@@ -1,0 +1,53 @@
+<div id="internaEcomm" class="py-3">
+    <div class="text-center px-2 py-3">
+        <div class=" d-flex">
+            <h3 class="fs-0 tp-titulo-interno  tp-ab-h1 mx-auto">
+                {txtcomprarTitulo}
+            </h3>
+        </div>
+    </div>
+    <div id="fondoEcomm" class="py-5">
+        <form id="formReserva">
+            <div class="container my-5">
+                <div class="row justify-content-center">
+                    <div class="col-12 col-xl-6 col-xxl-5">
+                        <div class="card">
+                            <div class="card-body px-3 py-4 px-lg-5 py-lg-4">
+                                {{/bloquePasos}}
+                                <div class="d-none" data-bd-paso="{pasoActual}">
+                                    {paso{pasoActual}}
+                                    <div class="row justify-content-center mt-3">
+                                        <div class="col-2 text-end">
+                                            <a href="#" data-bd-target="{pasoAnterior}"
+                                                class="btn btn-warning btn-lg btn-tg mx-auto {claseAnterior}"><i
+                                                    class="fa fa-chevron-left"></i></a>
+                                        </div>
+                                        <div class="col-auto text-center">
+                                            <a href="#" data-bd-target="{pasoSigiente}" data-bd="goon"
+                                                class="btn btn-warning btn-lg  px-5 btn-tg mx-auto">{continuarConfirmar}</a>
+                                        </div>
+                                        <div class="col-2">&nbsp;</div>
+                                    </div>
+                                </div>
+                                {{/bloquePasos}}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>
+<script>
+    // ésto lo tienen que cargar desde Tango Porteño
+    window.fechasShow = {
+        '2024-03-19': { 'almuerzo': ['Almuerzo 12.00', 'Almuerzo 14.00'], 'cena': ['Cena 20.00', 'Cena 12.00'] },
+        '2024-03-26': { 'almuerzo': ['Almuerzo 12.00', 'Almuerzo 14.00'] },
+        '2024-03-09': { 'cena': ['Cena 20.00', 'Cena 12.00'] },
+        '2024-04-19': { 'almuerzo': ['Almuerzo 12.00', 'Almuerzo 14.00'], 'cena': ['Cena 20.00', 'Cena 12.00'] },
+        '2024-04-26': { 'almuerzo': ['Almuerzo 12.00', 'Almuerzo 14.00'] },
+        '2024-04-09': { 'cena': ['Revellion', 'Vip', 'Ejecutivo'] },
+    };
+</script>
+<script src="{raiz}assets/reservas.js?v={version}-2"></script>
+<link rel="stylesheet" href="{raiz}assets/reservas.css?v={version}" />

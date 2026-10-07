@@ -1,0 +1,9 @@
+<div class="container">
+    <div class="row row-cols-1 justify-content-center align-items-center">
+        <div class="col">
+            <div class="d-flex justify-content-center">
+                <h1 class="text-gg py-5 my-5">404 / Not found</h1>
+            </div>
+        </div>
+    </div>
+</div>

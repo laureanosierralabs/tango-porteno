@@ -1,0 +1,46 @@
+<div id="internaPrensa" class="py-3">
+    <div class="container">
+        <div class="row justify-content-center align-items-center">
+            <div class="col-lg-7">
+                <div class="text-center px-2 py-3 d-flex">
+                    <h1 class="fs-0 tp-titulo-interno tp-ab-h1 mx-auto">{txtprensaTitulo}</h1>
+                </div>
+            </div>
+            <div class="col-lg-5">
+                <div class="text-center  px-2 py-3">
+                    <h2 class="text-light tp-m-h3">{txtprensaSubtitulo}</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+    <img alt="libro pequeño" src="{raiz}assets/img25/libro-sm2.webp" class="d-lg-none w-100" />
+    <img alt="libro grande" src="{raiz}assets/img25/libro-lg2.webp" class="d-none d-lg-block w-100" />
+    <div class="container my-5">
+        <div class="row g-3 g-lg-5 justify-content-center align-items-center">
+            {{/bloqueBlogPost}}
+            <div class="col-lg-8">
+                <div class="card w-100 h-100 card-tp">
+                    <div class="ratio ratio-16x9">
+                        <img alt="imagen cargada {nombre}" src="{raiz}imagenes/posteos/{imagen}.webp?tipo=post" class="w-100 h-100 object-cover">
+                    </div>
+                    <div class="card-body p-4 p-lg-5">
+                        <h2 class="card-title text-light">{nombre}</h2>
+                        <div class="card-text text-light mb-0 blog-post">{cuerpo}</div>
+                    </div>
+                </div>
+            </div>
+            {{/bloqueBlogPost}}
+        </div>
+    </div>
+    {ctaNS}
+</div>
+
+<style>
+    ol li[data-list="bullet"] {
+        list-style-type: disc;
+    }
+
+    ol li[data-list="ordered"] {
+        list-style-type: decimal;
+    }
+</style>

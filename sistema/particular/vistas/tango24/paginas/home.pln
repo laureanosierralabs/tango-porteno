@@ -1,0 +1,209 @@
+<div id="hero">
+    <div class="">
+        <div id="sliderHeroHome" class="mb-4">
+            <div id="carouselHome" class="carousel slide">
+                <div class="carousel-inner">
+                    {{/bloqueSliderHero}}
+                    {{/bloqueImagenes}}
+                    <div class="carousel-item {active}">
+                        <div class="d-block w-100">
+                            <img alt="imagen mobile {nombre} {numero}" src="{raiz}{imgMhomeSlider{numero}}?tipo=heroM" class="d-block d-lg-none w-100">
+                            <img alt="imagen desktop {nombre} {numero}" src="{raiz}{imgDhomeSlider{numero}}?tipo=heroD" class="d-none d-lg-block w-100">
+                        </div>
+                    </div>
+                    {{/bloqueImagenes}}
+                    {{/bloqueSliderHero}}
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselHome" data-bs-slide="prev">
+                    <i class="fa-solid fa-chevron-left"></i>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselHome" data-bs-slide="next">
+                    <i class="fa-solid fa-chevron-right"></i>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+        <div class="container-fluid mb-5">
+            <div class="position-relative">
+                <div class="h-100 d-flex align-items-center justify-content-center" id="sliderHomePrev">
+                    <i class="fa fa-chevron-left text-light"></i>
+                </div>
+                <div id="sliderHome">
+                    <div>
+                        <div class="text-center px-5 py-3 d-flex flex-column" data-ratio-contenido="1">
+                            <h1 class="tp-titulo tp-ab-h1 mt-auto d-flex mx-auto">
+                                {txthomeDistinguida}
+                            </h1>
+                            <div class="row justify-content-center">
+                                <div class="col-lg-8">
+                                    <h2 class="tp-texto tp-m-h3">{txthomeCorazon}</h2>
+                                </div>
+                            </div>
+                            <div class=" mb-auto">
+                                <a href="{raizPanel}comprar" class="btn btn-warning btn-sm btn-tg mt-2">{txthomeComprarOnline}</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="text-center px-5 py-3 d-flex flex-column" data-ratio-contenido="2">
+                            <h3 class="h4 text-light mt-auto">
+                                {txthomeAccesibilidades}
+                            </h3>
+                            <div class="row justify-content-center">
+                                <div class="col-lg-8">
+                                    <div class="row row-cols-2 row-cols-lg-4 jutify-content-between align-items-center mt-3 mb-auto">
+                                        <div class="col">
+                                            <img alt="home icono ascensor" src="{raiz}assets/img/icono_ascensor.png" class="img-fluid" />
+                                            <p class="tp-epigrafe">{txthomeAscensor}</p>
+                                        </div>
+                                        <div class="col">
+                                            <img alt="home icono silla de ruedas" src="{raiz}assets/img/icono_silla_de_ruedas.png" class="img-fluid" />
+                                            <p class="tp-epigrafe">{txthomeSilla}</p>
+                                        </div>
+                                        <div class="col">
+                                            <img alt="home icono aro magnetico" src="{raiz}assets/img/icono_aro_magnetico.png" class="img-fluid" />
+                                            <p class="tp-epigrafe">{txthomeAro}</p>
+                                        </div>
+                                        <div class="col">
+                                            <img alt="home icono perros de asistencia" src="{raiz}assets/img/icono_perros_asistencia.png" class="img-fluid" />
+                                            <p class="tp-epigrafe">{txthomePerros}</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="h-100 d-flex align-items-center justify-content-center" id="sliderHomeNext">
+                    <i class="fa fa-chevron-right text-light"></i>
+                </div>
+            </div>
+            <script>
+                function sliderHome() {
+                    var sliderHome = tns({
+                        container: '#sliderHome',
+                        prevButton: '#sliderHomePrev',
+                        nextButton: '#sliderHomeNext',
+                        autoplayButton: '.stop-button2',
+                        controls: true,
+                        nav: false,
+                        autoplay: false,
+                        items: 1,
+                        slideBy: 1,
+                        gutter: 0,
+                    });
+                }
+            </script>
+        </div>
+    </div>
+</div>
+<div id="nuestroShow" class="py-3">
+    <div class="text-center px-2 py-3 mt-5">
+        <div class="d-flex">
+            <h3 class="tp-titulo tp-ab-h2 d-flex mx-auto">
+                {txthomeShow}
+            </h3>
+        </div>
+        <p class="tp-texto tp-m-h3">{txthomeExperiencia}</p>
+    </div>
+    {sliderNS}
+</div>
+<div class="container py-lg-5">
+    <div id="gastronomia" class="py-3">
+        <div class="row g-3 gx-lg-5 align-items-center">
+            <div class="col-lg-4">
+                <h3 class="tp-titulo text-start tp-ab-h2">
+                    {txthomeGastronomia}
+                </h3>
+                <p class="tp-texto tp-m-h3">{txthomeCarta}</p>
+                <div class="d-flex mb-3 mt-3 justify-content-center align-items-center">
+                    <div>
+                        <img alt="home mobile gastronomia icono 1" src="{raiz}{imgMhomeGastronomiaIcono1}?tipo=icono30"
+                            class="d-block d-lg-none max-w-icono mx-auto" />
+                        <img alt="home desktop gastronomia icono 1" src="{raiz}{imgDhomeGastronomiaIcono1}?tipo=icono30"
+                            class="d-none d-lg-block max-w-icono mx-auto" />
+                        <div class="w-100 my-1"></div>
+                        <img alt="home mobile gastronomia icono 2" src="{raiz}{imgMhomeGastronomiaIcono2}?tipo=icono30"
+                            class="d-block d-lg-none max-w-icono mx-auto" />
+                        <img alt="home desktop gastronomia icono 2" src="{raiz}{imgDhomeGastronomiaIcono2}?tipo=icono30"
+                            class="d-none d-lg-block max-w-icono mx-auto" />
+                    </div>
+                    <div class="ms-3">
+                        <p class="tp-texto text-start mb-0 tp-m-h4">{txthomeVeggie}
+                        </p>
+                    </div>
+                </div>
+                <div class="text-start px-2 pb-3 d-none d-lg-block">
+                    <a href="{txtconoceMenuLink}" class="btn btn-warning btn-sm btn-tg mt-3" target="_blank">{txthomeConoceMenu}</a>
+                </div>
+            </div>
+            <div class="col-lg-8">
+                <div id="carouselG" class="carousel slide">
+                    <div class="carousel-inner">
+                        {{/bloqueImagenesGastronomiaSlider}}
+                        {{/bloqueImagenGastronomiaSlider}}
+                        <div class="carousel-item {active} px-2 px-lg-4">
+                            <img alt="home gastronomia slider mobile" src="{mobileGS}?w=510&ar=510:443" class="d-block d-lg-none w-75 mx-auto" />
+                            <img alt="home gastronomia slider desktop" src="{desktopGS}?w=600&ar=600:522" class="d-none d-lg-block w-75 mx-auto" />
+                        </div>
+                        {{/bloqueImagenGastronomiaSlider}}
+                        {{/bloqueImagenesGastronomiaSlider}}
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselG" data-bs-slide="prev">
+                        <i class="fa-solid fa-chevron-left"></i>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselG" data-bs-slide="next">
+                        <i class="fa-solid fa-chevron-right"></i>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+            <div class="col-12 d-lg-none">
+                <div class="text-center px-2 py-3">
+                    <a href="{raizPanel}gastronomia" class="btn btn-warning btn-sm btn-tg mt-2">{txthomeConoceMenu}</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{marcas}
+
+
+{{/bloquePopup}}
+<div class="modal" tabindex="-1" id="modalPopup">
+    <div class="modal-dialog  modal-dialog-centered  modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">&nbsp;</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <img alt="home popup imagen" src="{raiz}imagenes/{imagenPopup}.webp?tipo=popup" class="w-100" />
+                <div class="m-2 text-center">
+                    <div class="dropup-center dropup">
+                        <button type="button" class="btn btn-default dropdown-toggle p-1" data-bs-toggle="dropdown" aria-expanded="false">
+                            {idiomaActual}
+                        </button>
+                        <ul class="dropdown-menu bg-bordo">
+                            <li><a class="dropdown-item {activeLangEsp}" href="{linkAlternateEs}">{txtmenuEspaniol}</a></li>
+                            <li><a class="dropdown-item {activeLangPor}" href="{linkAlternatePt}">{txtmenuPortugues}</a></li>
+                            <li><a class="dropdown-item {activeLangIng}" href="{linkAlternateEn}">{txtmenuIngles}</a></li>
+                            <li><a class="dropdown-item {activeLangChi}" href="{linkAlternateZh}">{txtmenuChino}</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            {{/bloqueConBotonesPopup}}
+            <div class="modal-footer justify-content-center">
+                {{/bloqueBotonesPopup}}
+                <a href="{link_url}" class="btn btn-warning btn-sm btn-tg tp-m-h4">{link_texto}</a>
+                {{/bloqueBotonesPopup}}
+            </div>
+            {{/bloqueConBotonesPopup}}
+        </div>
+    </div>
+</div>
+{{/bloquePopup}}

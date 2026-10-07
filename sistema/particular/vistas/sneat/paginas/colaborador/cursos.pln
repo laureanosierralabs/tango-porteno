@@ -1,0 +1,19 @@
+<!-- Activity Timeline -->
+<div class="card mb-4">
+    <h5 class="card-header">Cursos del colaborador</h5>
+    <div class="table-responsive mb-3">
+        <table class="table datatable-project border-top">
+            <thead>
+                <tr>
+                    <th>Curso</th>
+                    <th>Fecha</th>
+                    <th>Aprovechamiento</th>
+                </tr>
+            </thead>
+        </table>
+    </div>
+</div>
+<!-- /Activity Timeline -->
+<script>
+    window.colaborador_idp='{colaborador_idp}';
+</script>

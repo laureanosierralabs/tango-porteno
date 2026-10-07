@@ -1,0 +1,156 @@
+<style>
+    @media (min-width: 550px) {
+        .offcanvas {
+            width: 85% !important;
+        }
+    }
+
+    @media (min-width: 992px) {
+        .offcanvas {
+            width: 50% !important;
+        }
+    }
+</style>
+<div class="content-wrapper">
+    <div class="container-xxl flex-grow-1 container-p-y">
+        <div class="card">
+            <h5 class="card-header d-flex">
+                <button class="add-new btn btn-primary ms-auto" data-bs-toggle="offcanvas" data-bs-target="#offcanvasAddUser" id="nuevoElemento"><i
+                        class="bx bx-plus me-0 me-sm-1"></i><span class="d-none d-sm-inline-block">Agregar
+                    </span></button>
+            </h5>
+            <div class="card-datatable table-responsive">
+                <table class="datatables-dinamico table border-top">
+                </table>
+            </div>
+            <!-- Offcanvas to add new user -->
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasAddUser" aria-labelledby="offcanvasAddUserLabel">
+                <div class="offcanvas-header">
+                    <h5 id="offcanvasAddUserLabel" class="offcanvas-title">Agregar</h5>
+                    <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body mx-0 flex-grow-0">
+                    <form class="add-new-user pt-0" id="formDinamico" data-bitdix="formulario" data-bd-url="{raizApi}{claseUrl}/guardar"
+                        data-callback="cerrarForm">
+                        <input type="hidden" name="idpublico" value="" />
+                        {lineasFormulario}
+                        <button type="submit" class="btn btn-primary me-sm-3 me-1 data-submit">Enviar</button>
+                        <button type="reset" class="btn btn-label-secondary" data-bs-dismiss="offcanvas">Cancelar</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+
+
+    </div>
+    <!-- / Content -->
+
+    <div class="content-backdrop fade"></div>
+</div>
+<!-- Content wrapper -->
+<script>
+    function configurarDatatable() {
+        window.dataTableConfig = JSON.parse('{dataTableConfig}');
+        window.dataTableConfig.ajax = '{raizApi}{claseUrl}/lista';
+        window.dataTableConfig.language = {
+            url: '/assets/sneat/vendor/libs/datatables-bs5/es-ES.json'
+        };
+        window.dataTableConfig.columnDefs = [
+            {
+                targets: -1,
+                title: "Acciones",
+                searchable: !1,
+                orderable: !1,
+                render: function (e, t, a, n) {
+                    return (
+                        '<div class="d-inline-block text-nowrap">' +
+                        '<a data-callback="verEdicion" data-bitdix="ajaxLink" href="' + window.PathsDinamicos.dinamicoEditar + '/' + a.idpublico +
+                        '" class="btn btn-sm btn-icon"><i class="bx bx-edit"></i></a>' +
+                        '<a data-post-callback="refrescarTabla" data-post-bitdix="ajaxLink" href="' + window.PathsDinamicos.dinamicoBorrar + '/' + a.idpublico +
+                        '" class="btn btn-sm btn-icon"><i class="bx bx-trash"></i></a>'
+                    );
+                },
+            },
+        ];
+        $('#nuevoElemento').click(function () {
+            $('#offcanvasAddUser form')[0].reset();
+            $('#offcanvasAddUser [name="idpublico"]').val('');
+            $('#offcanvasAddUser form img').each(function () {
+                $(this).attr('src', '');
+            });
+            abrirEditorQuill();
+            $('[data-bd="quill"]').each(function () {
+                var id = $(this).attr('id');
+                quilljss[id].setContents([]);
+            });
+        });
+    }
+    function cerrarForm(e, json) {
+        if (json.error == 0) {
+            $('#offcanvasAddUser form')[0].reset();
+            $('#offcanvasAddUser [name="idpublico"]').val('');
+            $('#offcanvasAddUser form img').each(function () {
+                $(this).attr('src', '');
+            });
+            refrescarTabla();
+            $('#offcanvasAddUser').offcanvas('hide');
+        }
+    }
+    function verEdicion(e, json) {
+        var datos = json.datos;
+        $('#offcanvasAddUser form')[0].reset();
+        $('#offcanvasAddUser form').find('input,select,textarea').each(function () {
+            var name = $(this).attr('name');
+            if ($(this).is('[type="radio"]')) {
+                $(this).prop('checked', datos[name] == $(this).val());
+            } else if ($(this).is('[type="checkbox"]')) {
+                var elegidos = datos[name.replace('[', '').replace(']', '')];
+                $(this).prop('checked', elegidos.includes($(this).val()));
+            } else {
+                $(this).val(datos[name]);
+            }
+        });
+        $('#offcanvasAddUser form').find('[data-imagen]').each(function () {
+            var name = $(this).attr('data-imagen');
+            $(this).attr('src', $(this).attr('data-base') + 'mini/' + $(this).attr('data-etiqueta') + '/' + datos[name]);
+        });
+        $('#offcanvasAddUser form').find('[data-adjunto]').each(function () {
+            var name = $(this).attr('data-adjunto');
+            $(this).attr('href', $(this).attr('data-raiz') + datos[name]);
+        });
+        $('#offcanvasAddUser').offcanvas('show');
+        abrirEditorQuill();
+    }
+    function refrescarTabla() {
+        $('.datatables-dinamico').DataTable().ajax.reload();
+    }
+    function initSeccion() {
+        $('body').on('click', '[data-post-bitdix="ajaxLink"]', function (e) {
+            e.preventDefault();
+            $('#modalBorrar').modal('show');
+            let btn = $('#btnModalBorrar');
+            let t = $(this);
+            btn.attr('data-callback', t.attr('data-post-callback'));
+            btn.attr('href', t.attr('href'));
+        });
+    }
+</script>
+<div class="modal fade" id="modalBorrar" tabindex="-1" role="dialog" aria-labelledby="modalBorrar" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="modalBasesLabel">&nbsp;</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body text-center">
+                <h3>Atención</h3>
+                <p>¿Está seguro de querrer borar el elemento actual?</p>
+            </div>
+            <div class="modal-footer">
+                <a href="#" class="btn btn-dark me-auto" data-bs-dismiss="modal">No</a>
+                <a href="#" class="btn btn-danger" id="btnModalBorrar" data-callback="" data-bitdix="ajaxLink" data-bs-dismiss="modal">Sí</a>
+            </div>
+        </div>
+    </div>
+</div>

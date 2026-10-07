@@ -1,0 +1,23 @@
+# Credenciales: el ambiente real vive solo en el servidor.
+# Para desarrollo local: copiar ambiente.ejemplo.php como ambiente.php.
+sistema/particular/configuracion/ambiente.php
+
+# Contenido que carga el cliente por CMS y archivos generados en el servidor
+archivos/originales/
+archivos/video/
+archivos/*.php
+imagenes/
+mini/
+
+# Material interno del proyecto: no se versiona ni se sube por FTP
+Tango - Recursos-Interno/
+
+# Videos pesados del sitio actual: siguen en el servidor (GitHub no acepta
+# archivos de más de 100 MB). Incluye el video del dron (assets/videos/).
+assets/*.mp4
+assets/videos/
+
+# Dumps de base y logs
+*.sql
+!migraciones/**/*.sql
+*.log

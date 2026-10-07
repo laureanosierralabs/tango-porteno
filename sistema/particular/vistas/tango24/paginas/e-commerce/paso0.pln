@@ -1,0 +1,76 @@
+<p class="text-light  text-center fw-bold h4 mb-4">Idioma</p>
+<select name="idioma" class="form-control my-4" placeholder="Seleccionar idioma">
+    {{/bloqueSelIdiomas}}
+    <option value="{nombre}" {selected}>{nombre}</option>
+    {{/bloqueSelIdiomas}}
+</select>
+<p class="text-light  text-center fw-bold h4 mb-4">Cantidad de personas</p>
+<div class="row g-3 mb-4 align-items-center">
+    <div class="col-6">
+        <p class="text-light fw-bold h4 mb-1">Adultos</p>
+        <p class="text-light mb-0">A partir de 12 años</p>
+    </div>
+    <div class="col-6">
+        <div class="row justify-content-between g-0 align-items-center">
+            <div class="col-3">
+                <a href="#" data-bd-click="adultos-minus"
+                    class="btn btn-warning btn-lg btn-tg mx-auto {claseAnterior}"><i class="fa fa-minus"></i></a>
+            </div>
+            <div class="col-auto">
+                <h1 class="text-center text-light mb-0 fw-bold" data-bd-texto="adultos">0</h1>
+            </div>
+            <div class="col-3">
+                <a href="#" data-bd-click="adultos-plus"
+                    class="btn btn-warning btn-lg btn-tg mx-auto {claseAnterior}"><i class="fa fa-plus"></i></a>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="row g-3 mb-4 align-items-center">
+    <div class="col-6">
+        <p class="text-light fw-bold h4 mb-1">Niños</p>
+        <p class="text-light mb-0">De 4 a 12 años</p>
+    </div>
+    <div class="col-6">
+        <div class="row justify-content-between g-0 align-items-center">
+            <div class="col-3">
+                <a href="#" data-bd-click="ninios-minus"
+                    class="btn btn-warning btn-lg btn-tg mx-auto {claseAnterior}"><i class="fa fa-minus"></i></a>
+            </div>
+            <div class="col-auto">
+                <h1 class="text-center text-light mb-0 fw-bold" data-bd-texto="ninios">0</h1>
+            </div>
+            <div class="col-3">
+                <a href="#" data-bd-click="ninios-plus" class="btn btn-warning btn-lg btn-tg mx-auto {claseAnterior}"><i
+                        class="fa fa-plus"></i></a>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="row g-3 mb-4 align-items-center">
+    <div class="col-6">
+        <p class="text-light fw-bold h4 mb-1">Bebés</p>
+        <p class="text-light mb-0">De 0 a 3 años</p>
+    </div>
+    <div class="col-6">
+        <div class="row justify-content-between g-0 align-items-center">
+            <div class="col-3">
+                <a href="#" data-bd-click="bebes-minus" class="btn btn-warning btn-lg btn-tg mx-auto {claseAnterior}"><i
+                        class="fa fa-minus"></i></a>
+            </div>
+            <div class="col-auto">
+                <h1 class="text-center text-light mb-0 fw-bold" data-bd-texto="bebes">0</h1>
+            </div>
+            <div class="col-3">
+                <a href="#" data-bd-click="bebes-plus" class="btn btn-warning btn-lg btn-tg mx-auto {claseAnterior}"><i
+                        class="fa fa-plus"></i></a>
+            </div>
+        </div>
+    </div>
+</div>
+<p class="text-light text-center mb-4 px-4">En caso de superar las 15 personas,
+    se puede realizar una nueva compra
+    con el mismo nombre del titular</p>
+<input name="adultos" value="0" type="hidden" />
+<input name="ninios" value="0" type="hidden" />
+<input name="bebes" value="0" type="hidden" />

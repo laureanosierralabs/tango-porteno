@@ -1,0 +1,101 @@
+<div id="internaNC" class="py-3">
+    <div class="text-center px-2 py-3">
+        <h3 class="fs-0 tp-titulo-interno">
+            {txtncTitulo}
+        </h3>
+    </div>
+    <img src="{raiz}{imgDncHero}" class="w-100 d-none d-lg-block mb-3" />
+    <img src="{raiz}{imgMncHero}" class="w-100 d-block d-lg-none mb-3" />
+    <div class="container my-5">
+        <h5 class="fs-4 text-light text-center px-5 px-md-0 text-gg">{txtncImagen}</h5>
+        <h3 class="tp-titulo text-center">{txtncCiudad}</h3>
+        <div class="my-5">
+            <div class="row justify-content-center align-items-center g-3 g-lg-5">
+                <div class="col-8 col-lg-6">
+                    <img src="{raiz}{imgDncSlide1}" class="w-100 d-none d-lg-block" />
+                    <img src="{raiz}{imgMncSlide1}" class="w-100 d-block d-lg-none" />
+                </div>
+                <div class="col-10 col-lg-6">
+                    <p class="tp-texto text-center text-lg-start">{txtncCorazon}</p>
+                    <img src="{raiz}assets/img/casa-misc-desktop.png" class="w-100 d-none d-lg-block" />
+                </div>
+            </div>
+            <img src="{raiz}assets/img/casa-misc-mobile.png" class="w-100 d-lg-none" />
+        </div>
+    </div>
+    <img src="{raiz}{imgDncCine}" class="w-100 my-5 d-none d-lg-block" />
+    <img src="{raiz}{imgMncCine}" class="w-100 my-5 d-block d-lg-none" />
+    <div class="container my-5">
+        <div class="row justify-content-center align-items-center g-3 g-lg-5">
+            <div class="col-lg-7">
+                <p class="tp-texto text-center text-lg-start mb-0">{txtncLujoso}</p>
+            </div>
+            <div class="col-lg-5">
+                <div class="row justify-content-center g-4">
+                    {{/bloquePastillas}}
+                    <div class="separadorNC col-auto text-center">
+                        <img src="{raiz}assets/img/nc-linea-vertical.png" class="img-fluid" />
+                    </div>
+                    <div class="corteNC w-100 text-center">
+                        <img src="{raiz}assets/img/nc-linea-horizontal.png" class="img-fluid" />
+                    </div>
+                    <div class="pastillaNC text-center col">
+                        <div class="d-flex h-100 flex-column">
+                            <h3 class="small text-light mt-auto text-uppercase">{txtncPastilla{numero}Blanco}</h3>
+                            <h5 class="fs-6 fw-bold text-gg mb-auto">{txtncPastilla{numero}Dorado}</h5>
+                        </div>
+                    </div>
+                    {{/bloquePastillas}}
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="my-1" id="internaNCAD">
+    <div class="container">
+        <div class="row justify-content-around align-items-center g-3 g-lg-5 mt-5">
+            <div class="col-md-4">
+                <p class="tp-texto text-center mt-3 mt-md-0 mb-0" id="curva1">{txtncCurva1}</p>
+                <h3 class="tp-titulo text-gg text-center">{txtncBajoCurva1}</h3>
+            </div>
+            <div class="col-md-4">
+                <img src="{raiz}{imgMncArtDeco}" class="d-block d-lg-none w-100" />
+                <img src="{raiz}{imgDncArtDeco}" class="d-none d-lg-block w-100" />
+            </div>
+            <div class="col-md-4">
+                <p class="tp-texto text-center mt-3 mt-md-0 mb-0" id="curva2">{txtncCurva2}</p>
+                <h3 class="tp-titulo text-gg text-center">{txtncBajoCurva2}</h3>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="container my-5">
+    <div class="row justify-content-center align-items-center g-3 g-lg-5">
+        <div class="col-9 col-lg-auto">
+            <p class="tp-texto text-center text-lg-end mb-0">{txtncVeni}</p>
+        </div>
+        <div class="col-9 col-lg-auto text-center text-lg-start">
+            <a href="{raiz}compra" class="btn btn-warning btn-sm btn-tg mt-2 mt-lg-0">{txtncCompra}</a>
+        </div>
+    </div>
+</div>
+<div class="my-5">
+    {ctaNS}
+</div>
+<div class="my-5">
+    {mapa}
+</div>
+<script src="https://cdn.jsdelivr.net/gh/peterhry/CircleType@2.3.1/dist/circletype.min.js"></script>
+<script>
+    // Instantiate `CircleType` with an HTML element.
+    const circleType = new CircleType(document.getElementById('curva1'));
+
+    // Set the text radius and direction. Note: setter methods are chainable.
+    circleType.radius(210);
+    
+    // Instantiate `CircleType` with an HTML element.
+    const circleType2 = new CircleType(document.getElementById('curva2'));
+
+    // Set the text radius and direction. Note: setter methods are chainable.
+    circleType2.radius(210);
+</script>

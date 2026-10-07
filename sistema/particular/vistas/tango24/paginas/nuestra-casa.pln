@@ -1,0 +1,94 @@
+<div id="internaNC" class="py-3">
+    <div class="text-center px-2 py-3">
+        <div class=" d-flex">
+            <h1 class="fs-0 tp-titulo-interno tp-ab-h1 mx-auto">
+                {txtncTitulo}
+            </h1>
+        </div>
+    </div>
+    <img alt="home desktop nuestra casa hero" src="{raiz}{imgDncHero}?tipo=heroD" class="w-100 d-none d-lg-block mb-3" />
+    <img alt="home mobile nuestra casa hero" src="{raiz}{imgMncHero}?tipo=heroM" class="w-100 d-block d-lg-none mb-3" />
+    <div class="container my-5">
+        <h5 class=" text-light text-center px-5 px-md-0 text-gg tp-m-h2">{txtncImagen}</h5>
+        <h2 class="tp-titulo text-center tp-ab-h2">{txtncCiudad}</h2>
+        <div class="my-5">
+            <div class="row justify-content-center align-items-center g-3 g-lg-5">
+                <div class="col-8 col-lg-6">
+                    <img alt="desktop nuestra casa slide 1" src="{raiz}{imgDncSlide1}?tipo=slideRecuadroD" class="w-100 d-none d-lg-block" />
+                    <img alt="mobile nuestra casa slide 1" src="{raiz}{imgMncSlide1}?tipo=slideRecuadroM" class="w-100 d-block d-lg-none" />
+                </div>
+                <div class="col-10 col-lg-6">
+                    <p class="tp-texto text-center text-lg-start tp-m-h4">{txtncCorazon}</p>
+                    <img alt="desktop casa misc" src="{raiz}assets/img/casa-misc-desktop.png" class="w-100 d-none d-lg-block" />
+                </div>
+            </div>
+            <img alt="mobile casa misc" src="{raiz}assets/img/casa-misc-mobile.png" class="w-100 d-lg-none" />
+        </div>
+    </div>
+    <div class="container my-4">
+        <video class="w-100" controls>
+            <source src="{raiz}assets/videos/dron-sm.mp4" type="video/mp4" media="all and (max-width: 480px)">
+            <source src="{raiz}assets/videos/dron-lg.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+    <img alt="desktop nuestra casa cine" src="{raiz}{imgDncCine}?tipo=anchoD" class="w-100 my-5 d-none d-lg-block" />
+    <img alt="mobile nuestra casa cine" src="{raiz}{imgMncCine}?tipo=anchoM" class="w-100 my-5 d-block d-lg-none" />
+    <div class="container my-5">
+        <div class="row justify-content-center align-items-center g-3 g-lg-5">
+            <div class="col-lg-7">
+                <p class="tp-texto text-center text-lg-start mb-0  tp-m-h3">{txtncLujoso}</p>
+            </div>
+            <div class="col-lg-5">
+                <div class="row justify-content-center g-4">
+                    {{/bloquePastillas}}
+                    <div class="separadorNC col-auto text-center">
+                        <img alt="separador vertical nuestra casa" src="{raiz}assets/img/nc-linea-vertical.png" class="img-fluid" />
+                    </div>
+                    <div class="corteNC w-100 text-center">
+                        <img alt="separador horizontal nuestra casa" src="{raiz}assets/img/nc-linea-horizontal.png" class="img-fluid" />
+                    </div>
+                    <div class="pastillaNC text-center col">
+                        <div class="d-flex h-100 flex-column">
+                            <h3 class="small text-light mt-auto text-uppercase">{txtncPastilla{numero}Blanco}</h3>
+                            <h5 class=" fw-bold text-gg mb-auto tp-m-h3">{txtncPastilla{numero}Dorado}</h5>
+                        </div>
+                    </div>
+                    {{/bloquePastillas}}
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<img alt="mobile nuestra casa art deco" src="{raiz}{imgMncArtDeco}?tipo=anchoM" class="w-100 d-block d-lg-none mb-3" />
+<img alt="desktop nuestra casa art deco" src="{raiz}{imgDncArtDeco}?tipo=anchoD" class="w-100 d-none d-lg-block mb-3" />
+<div class="container my-5">
+    <div class="row justify-content-center align-items-center g-3 g-lg-5">
+        <div class="col-9 col-lg-auto">
+            <p class="tp-texto text-center text-lg-end mb-0 tp-m-h3">{txtncVeni}</p>
+        </div>
+        <div class="col-9 col-lg-auto text-center text-lg-start">
+            <a href="{raizPanel}comprar" class="btn btn-warning btn-sm btn-tg mt-2 mt-lg-0">{txtncCompra}</a>
+        </div>
+    </div>
+</div>
+<div class="my-5">
+    {ctaNS}
+</div>
+<div class="my-5">
+    {mapa}
+</div>
+<script src="https://cdn.jsdelivr.net/gh/peterhry/CircleType@2.3.1/dist/circletype.min.js"></script>
+<script>
+    // Instantiate `CircleType` with an HTML element.
+    const circleType = new CircleType(document.getElementById('curva1'));
+
+    // Set the text radius and direction. Note: setter methods are chainable.
+    circleType.radius(210);
+
+    // Instantiate `CircleType` with an HTML element.
+    const circleType2 = new CircleType(document.getElementById('curva2'));
+
+    // Set the text radius and direction. Note: setter methods are chainable.
+    circleType2.radius(210);
+</script>

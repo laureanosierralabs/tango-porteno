@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="{htmlLang}">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+    <title>{cliente}{titleAdicional}</title>
+    <link href="{raiz}assets/dist/bootstrap-5.3.8-dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{raiz}assets/dist/bootstrap-icons-1.13.1/bootstrap-icons.css">
+    <link href="{raiz}assets/fa/css/all.min.css" rel="stylesheet" />
+
+    <link rel="canonical" href="https:{canonical}" />{{/bloqueAlternates}}
+    <link rel="alternate" hreflang="{hrefLang}" href="https:{alternate}" />{{/bloqueAlternates}}
+    {{/bloqueSelectorIdioma}}
+    <link rel="alternate" hreflang="x-default" href="https:{xdefault}" />{{/bloqueSelectorIdioma}}
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    {{/bloqueDatepicker1}}
+    <link href="{raiz}plugins/js/datepicker/css/bootstrap-datepicker.min.css" rel="stylesheet" />
+    {{/bloqueDatepicker1}}
+    <link href="{raiz}assets/main.min.css?v={version}11" rel="stylesheet" />
+    <link rel="icon" type="image/png" href="{raiz}assets/favicon.png">
+    <link rel="stylesheet" href="{raiz}assets/dist/tiny-slider/tiny-slider.css">
+    <!--[if (lt IE 9)]><script src="{raiz}assets/dist/tiny-slider/tiny-slider.helper.ie8.js"></script><![endif]-->
+    <!-- Google Tag Manager -->
+    <script>(function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-NPVV4RFH');</script>
+    <!-- End Google Tag Manager -->
+    <meta name="facebook-domain-verification" content="swgnezxb7b8mzekohgrsi7sbnwbs2l" />
+
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NPVV4RFH" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <header class=" sticky-top">
+        <div class="container">
+            <nav class="navbar navbar-expand-xl">
+                <div class="row gx-0 w-100 justify-content-between align-items-center">
+                    <div class="col-5 col-xl-12">
+                        <a href="{raizPanel}">
+                            <img alt="logo" src="/assets/img/logo.png" class="img-fluid py-lg-4" /></a>
+                    </div>
+                    <div class="col-7 text-end d-xl-none">
+                        <a href="{comprarAhoraCTA}" class="btn btn-warning btn-sm btn-tg px-2">{txtmenuComprarAhora}</a>
+                        <button class="navbar-toggler border-0 px-1" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+                            aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+                            <i class="fa-solid fa-bars text-gg"></i>
+                        </button>
+                        <button class="navbar-toggler border-0 px-1" type="button" data-bs-toggle="collapse" data-bs-target="#navbarIdioma"
+                            aria-controls="navbarIdioma" aria-expanded="false" aria-label="Toggle navigation">
+                            {idiomaActual}
+                        </button>
+                    </div>
+                </div>
+                <div class="navbar-collapse collapse ms-auto text-end" id="navbarMenu">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0 align-items-xl-center">
+                        <li class="nav-item">
+                            <a class="nav-link {activoMenuNuestraCasa}" aria-current="page" href="{raizPanel}nuestra-casa">{txtmenuCasa}</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link {activoMenuNuestroShow}" href="{raizPanel}nuestro-show">{txtmenuShow}</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link {activoMenuGastronomia}" href="{raizPanel}gastronomia">{txtmenuGastronomia}</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link {activoMenuEventos}" href="{raizPanel}eventos">{txtmenuEventos}</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link {activoMenuPrensa} {activoMenuBlog}" href="{raizPanel}blog">{txtmenuPrensa}</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link {activoMenuTarifas}" href="{raizPanel}tarifas">{txtmenuTarifas}</a>
+                        </li>
+                        <li class="nav-item d-none d-xl-block">
+                            <a class="nav-link btn btn-warning btn-sm btn-tg text-dark px-3 py-2 mx-2" href="{comprarAhoraCTA}">{txtmenuComprarAhora}</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link {activoMenuContacto}" href="{raizPanel}contacto">
+                                <span class="d-xl-none">{txtmenuContacto}</span>
+                                <span class="d-none d-xl-inline"><i class="fa-regular fa-envelope"></i></span>
+                            </a>
+                        </li>
+                        <li class="nav-item banderas">
+                            <div class="d-none d-xl-block">
+                                <div class="btn-group">
+                                    <button type="button" class="btn btn-default dropdown-toggle p-1 ms-2" data-bs-toggle="dropdown" aria-expanded="false">
+                                        <span class="text-light">{idiomaActual}</span>
+                                    </button>
+                                    <ul class="dropdown-menu dropdown-menu-end bg-bordo text-end">
+                                        <li><a class="dropdown-item {activeLangEsp}" href="{linkAlternateEs}">{txtmenuEspaniol}</a></li>
+                                        <li><a class="dropdown-item {activeLangPor}" href="{linkAlternatePt}">{txtmenuPortugues}</a></li>
+                                        <li><a class="dropdown-item {activeLangIng}" href="{linkAlternateEn}">{txtmenuIngles}</a></li>
+                                        <li><a class="dropdown-item {activeLangChi}" href="{linkAlternateZh}">{txtmenuChino}</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class=" d-lg-none">
+                    <div class="navbar-collapse collapse ms-auto text-end" id="navbarIdioma">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0 align-items-xl-center">
+                            <li class="nav-item"><a class="nav-link" href="{linkAlternateEs}">{txtmenuEspaniol}</a></li>
+                            <li class="nav-item"><a class="nav-link" href="{linkAlternateEn}">{txtmenuIngles}</a></li>
+                            <li class="nav-item"><a class="nav-link" href="{linkAlternatePt}">{txtmenuPortugues}</a></li>
+                            <li class="nav-item"><a class="nav-link" href="{linkAlternateZh}">{txtmenuChino}</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <div class="flex-fill d-flex">
+        <div class="container-fluid px-0">
+            {interna}
+            <footer class="text-center pt-3">
+                <img alt="logo" src="/assets/img/logo.png" class="img-fluid" />
+                <div class="text-center px-5 py-3">
+                    <p class="tp-texto tp-m-h4">{txtpieTango}</p>
+                    <p class="d-flex justify-content-center align-items-center" style="gap: 10px"><a href="{txtlinkFacebook}" target="_blank"><img alt="icono facebook" src="/assets/img/icono_facebook.png"
+                                class="img-fluid" /></a>
+                        <a href="{txtlinkInstagram}" target="_blank"><img alt="icono instagram" src="/assets/img/icono_ig.png" class="img-fluid" /></a>
+                        <a href="{txtlinkLinkedIn}" target="_blank"><img alt="icono linkedin" src="/assets/img/icono_in.png" class="img-fluid" /></a>
+                        <a href="https://www.tiktok.com/@tangoporteno" target="_blank"><img alt="icono tiktok" src="/assets/img/icono_tiktok.png" class="img-fluid" /></a>
+                    </p>
+                    <div class="row justify-content-center align-items-center gx-5">
+                        <div class="col-12 col-md-auto">
+                            <div class="d-flex mb-3 justify-content-center align-items-center">
+                                <div>
+                                    <img alt="icono telefono" src="/assets/img/icono_telefono.png" />
+                                </div>
+                                <p class="mb-0 text-light ms-3 tp-m-h3">{txtpieTelefono}</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-auto">
+                            <div class="d-flex mb-3 justify-content-center align-items-center">
+                                <div>
+                                    <img alt="icono mail" src="/assets/img/icono_mail.png" />
+                                </div>
+                                <p class="mb-0 text-light ms-3 tp-m-h3">{txtpieEmail}</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-auto">
+                            <div class="d-flex mb-3 justify-content-center align-items-center">
+                                <div>
+                                    <img alt="icono whatsapp" src="/assets/img/icono_whatsapp.png" />
+                                </div>
+                                <p class="mb-0 text-light ms-3 tp-m-h3"><a href="https://wa.me/5491156068922" target="_blank">+54 9 11 5606-8922</a></p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-auto">
+                            <div class="d-flex mb-3 justify-content-center align-items-center">
+                                <div>
+                                    <img alt="icono direccion" src="/assets/img/icono_direccion.png" />
+                                </div>
+                                <p class="mb-0 text-light ms-3 tp-m-h3">{txtpieDireccion}</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row justify-content-center align-items-center my-3">
+                        <div class="col">
+                            <a class="text-light mx-3" href="/es">{txtmenuEspaniol}</a>
+                            <a class="text-light mx-3" href="/en">{txtmenuIngles}</a>
+                            <a class="text-light mx-3" href="/pt">{txtmenuPortugues}</a>
+                            <a class="text-light mx-3" href="/zh">{txtmenuChino}</a>
+                        </div>
+                    </div>
+                    <div class="row justify-content-center align-items-center my-3">
+                        <div class="col">
+                            <div class="d-flex mb-3 justify-content-center">
+                                <p class="mb-0 text-light ms-3 tp-m-h4">{txtdesarrolladoPor} <a target="_blank" class="fw-bold"
+                                        href="https://www.onelove.com.ar/">OneLoveAgencia</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+    <script src="{raiz}assets/sneat/vendor/libs/jquery/jquery.js?v={version}"></script>
+    <script src="{raiz}assets/dist/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+    {{/bloqueFormulario}}
+    <script src="{raiz}assets/bitdix/bitdix.bs5.min.js?v={version}"></script>
+    {{/bloqueFormulario}}
+    <script src="{raiz}assets/dist/tiny-slider/tiny-slider.js"></script>
+    {{/bloqueDatepicker2}}
+    <script src="{raiz}plugins/js/datepicker/js/bootstrap-datepicker.min.js"></script>
+    <script src="{raiz}plugins/js/datepicker/locales/bootstrap-datepicker.es.min.js"></script>
+    {{/bloqueDatepicker2}}
+    <script src="{raiz}assets/main.min.js?v={version}11"></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-W3M23RNHEL"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-W3M23RNHEL');
+    </script>
+    <!-- Código de instalación Cliengo para Tango Porteño -->
+    <script type="text/javascript">
+        (function () {
+            var ldk = document.createElement('script');
+            ldk.type = 'text/javascript';
+            ldk.async = true;
+            ldk.src = 'https://s.cliengo.com/weboptimizer/6a1f39f2c9abf1330805f3f7/6a1f39f3c9abf1330805f3f9.js?platform=onboarding_modular';
+            var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ldk, s);
+        })();
+    </script>
+</body>
+
+</html>

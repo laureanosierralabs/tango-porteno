@@ -1,0 +1,67 @@
+{
+  "data": [
+    {
+      "project_name": "Gente (Parte I)",
+      "framework": "Técnico - IEPC",
+      "total_task": "122/240",
+      "project_image": "event-label.png",
+      "hours": "210:30h",
+      "progress": "60",
+      "calificacion": 8
+    },
+    {
+      "project_name": "Seguridad (Nivel 1)",
+      "framework": "Técnico - IEPC",
+      "total_task": "9/50",
+      "project_image": "event-label.png",
+      "hours": "89h",
+      "progress": "15",
+      "calificacion": 9
+    },
+    {
+      "project_name": "FPS",
+      "framework": "Técnico - IEPC",
+      "total_task": "100/190",
+      "project_image": "event-label.png",
+      "hours": "129:45h",
+      "progress": "90",
+      "calificacion": 10
+    },
+    {
+      "project_name": "Gente (Parte II)",
+      "framework": "Técnico - IEPC",
+      "total_task": "12/86",
+      "project_image": "event-label.png",
+      "hours": "45h",
+      "progress": "49",
+      "calificacion": 8
+    },
+    {
+      "project_name": "Fundamentos de Manufactura",
+      "framework": "Técnico - IEPC",
+      "total_task": "234/378",
+      "project_image": "event-label.png",
+      "hours": "67:10h",
+      "progress": "73",
+      "calificacion": 7
+    },
+    {
+      "project_name": "Shadowing",
+      "framework": "Técnico - IEPC",
+      "total_task": "264/537",
+      "project_image": "event-label.png",
+      "hours": "108:39h",
+      "progress": "81",
+      "calificacion": 9
+    },
+    {
+      "project_name": "Cierre de programa",
+      "framework": "Técnico - IEPC",
+      "total_task": "214/627",
+      "project_image": "event-label.png",
+      "hours": "88:19h",
+      "progress": "78",
+      "calificacion": 10
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+<div id="internaGastronomia" class="py-3">
+    <div class="text-center px-2 py-3">
+        <h3 class="fs-0 tp-titulo-interno">
+            {txtgastronomiaTitulo}
+        </h3>
+    </div>
+    <img src="{raiz}{imgMgastronomiaHero}" class="d-block d-lg-none w-100 mb-3" />
+    <img src="{raiz}{imgDgastronomiaHero}" class="d-none d-lg-block w-100 mb-3" />
+    <div class="container my-5">
+        <p class="text-light fs-3 text-center">{txtgastronomia3menu}</p>
+        <div class="row justify-content-center g-1 g-lg-4 align-items-center">
+            {{/bloqueMenus}}
+            <div class="separadorG col-auto">
+                <img src="{raiz}{imgDgSeparador}" class="d-none d-lg-block img-fluid" />
+                <img src="{raiz}{imgMgSeparador}" class="d-block d-lg-none img-fluid" />
+            </div>
+            <div class="pastillaG text-center col-auto col-lg-auto">
+                <div class="d-flex h-100 flex-column">
+                    <h3 class="fs-0 tp-titulo-b mt-auto mb-0">{txtgMenu{numero}}</h3>
+                </div>
+            </div>
+            {{/bloqueMenus}}
+        </div>
+    </div>
+    <div class="container my-5">
+        <p class="text-light fs-3 text-center mb-4">{txtgastronomiaNombres}</p>
+        <p class="text-gg fs-3 text-center fw-bold"><a href="https://linktr.ee/tangoporteno" target="_blank">&gt;
+                {txtgastronomiaConoce}</a></p>
+    </div>
+    <div class="bgVaridad"
+        style="--bg-sm: url('{raiz}{imgMgastronomiaFondo}'); --bg-lg: url('{raiz}{imgDgastronomiaFondo}');">
+        <div class="container my-5">
+            <div class="my-slider">
+                {{/bloqueSlidesInternaG1}}
+                <div>
+                    <div class="imgTNS">
+                        <img src="{raiz}{imgMgastronomiaInternaSlide{numero}}"
+                            class="d-block d-lg-none w-100 imgBorde" />
+                        <img src="{raiz}{imgDgastronomiaInternaSlide{numero}}"
+                            class="d-none d-lg-block w-100 imgBorde" />
+                    </div>
+                </div>
+                {{/bloqueSlidesInternaG1}}
+            </div>
+            <div class="navsTNS d-flex justify-content-center mt-2">
+                {{/bloqueSlidesInternaG2}}
+                <div class="navsTNSdot"></div>
+                {{/bloqueSlidesInternaG2}}
+            </div>
+            <div class="d-none"><i class="stop-button">stop-button</i></div>
+            <script>
+                function initSeccion() {
+                    var slider = tns({
+                        container: '.my-slider',
+                        autoplay: true,
+                        controls: false,
+                        navContainer: '.navsTNS',
+                        autoplayButton: '.stop-button',
+                        items: 1,
+                        slideBy: 1,
+                        gutter: 10,
+                    });
+                }
+            </script>
+        </div>
+    </div>
+    <div class="container my-5">
+        <div class="text-center px-2 py-3">
+            <h3 class="fs-0 tp-titulo-interno">
+                {txtgastronomiaStaff}
+            </h3>
+        </div>
+        <img src="{raiz}{imgMgastronomiaStaff}" class="d-block d-lg-none w-100 mb-3 imgBorde" />
+        <img src="{raiz}{imgDgastronomiaStaff}" class="d-none d-lg-block w-100 mb-3 imgBorde" />
+        <div class="my-5">
+            <p class="text-light fs-3 text-center">{txtgastronomiaPlato}</p>
+        </div>
+    </div>
+    <div class="container my-5" id="sliderStaffGastronomia">
+        <div class="text-center">
+            <img src="{raiz}{imgMgastronomiaMiscelanea}" class="mx-auto d-block d-lg-none img-fluid mb-3" />
+            <img src="{raiz}{imgDgastronomiaMiscelanea}" class="mx-auto d-none d-lg-block img-fluid mb-3" />
+        </div>
+        <div class="my-4">
+            <div id="carousel" class="carousel slide">
+                <div class="carousel-inner">
+                    {{/bloqueSliderStaff}}
+                    {{/bloqueImagenes}}
+                    <div class="carousel-item {active}">
+                        <div class="d-block w-100">
+                            <img src="{raiz}{imgMgastronomiaSliderStaff{numero}}" class="d-block d-lg-none w-100"
+                                alt="...">
+                            <img src="{raiz}{imgDgastronomiaSliderStaff{numero}}" class="d-none d-lg-block w-100"
+                                alt="...">
+                            <div class="carousel-caption d-flex flex-column bg-bordo-t">
+                                <div class="my-auto w-50">
+                                    <img src="{raiz}{imgMgastronomiaSliderStaffIcono{numero}}"
+                                        class="d-inline-block d-lg-none img-fluid" alt="...">
+                                    <img src="{raiz}{imgDgastronomiaSliderStaffIcono{numero}}"
+                                        class="d-none d-lg-inline-block img-fluid" alt="...">
+                                    <h3 class="fs-2 tp-titulo mt-3 mb-1">
+                                        {txtgastronomiaSliderStaffDorado{numero}}
+                                    </h3>
+                                    <p class="text-light fs-3 text-center mb-0 fst-italic">
+                                        {txtgastronomiaSliderStaffBlanco{numero}}</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    {{/bloqueImagenes}}
+                    {{/bloqueSliderStaff}}
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev">
+                    <i class="bi bi-chevron-left"></i>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next">
+                    <i class="bi bi-chevron-right"></i>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+        <div class="text-center">
+            <img src="{raiz}{imgMgastronomiaMiscelanea}" class="rotate-180 mx-auto d-block d-lg-none img-fluid mb-3" />
+            <img src="{raiz}{imgDgastronomiaMiscelanea}" class="rotate-180 mx-auto d-none d-lg-block img-fluid mb-3" />
+        </div>
+    </div>
+    {ctaNS}
+</div>

@@ -1,0 +1,38 @@
+<div class="container">
+    <div class="my-slider">
+        {{/bloqueSlidesNS1}}
+        <div>
+            <div class="imgTNS">
+                <img src="{raiz}{imgMnsSlide{numero}}" class="d-block d-lg-none w-100" />
+                <img src="{raiz}{imgDnsSlide{numero}}" class="d-none d-lg-block w-100" />
+            </div>
+        </div>
+        {{/bloqueSlidesNS1}}
+    </div>
+    <div class="navsTNS d-flex justify-content-center mt-2">
+        {{/bloqueSlidesNS2}}
+        <div class="navsTNSdot"></div>
+        {{/bloqueSlidesNS2}}
+    </div>
+    <div class="d-none"><i class="stop-button">stop-button</i></div>
+    <script>
+        function initSeccion() {
+            var slider = tns({
+                container: '.my-slider',
+                autoplay: true,
+                controls: false,
+                navContainer: '.navsTNS',
+                autoplayButton: '.stop-button',
+                items: 1,
+                slideBy: 1,
+                gutter: 10,
+                responsive: {
+                    992: {
+                        items: 3,
+                        slideBy: 1
+                    }
+                }
+            });
+        }
+    </script>
+</div>

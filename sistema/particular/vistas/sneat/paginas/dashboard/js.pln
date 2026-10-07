@@ -1,0 +1,257 @@
+<script src="{raiz}assets/sneat/js/dashboards-analytics.js?v={version}"></script>
+
+<!-- Vendors JS -->
+<script src="{raiz}assets/sneat/vendor/libs/apex-charts/apexcharts.js?v={version}"></script>
+
+<script src="{raiz}assets/sneat/vendor/libs/moment/moment.js"></script>
+<script src="{raiz}assets/sneat/vendor/libs/datatables-bs5/datatables-bootstrap5.js"></script>
+
+<script>
+    $(function () {
+        if ($('#modalTos').length > 0) {
+            $("#iframeTos").contents().find('[name="tos"]').change(function () {
+                var val = $(this).val();
+                $.ajax({
+                    url: '{raizApi}empleados/aceptarTos',
+                    type: 'post',
+                    dataType: 'json',
+                    cache: false,
+                    data: {
+                        tos: val
+                    }
+                }).always(function (json) {
+                    revisarJson(null, json);
+                }).done(function (json) {
+                    if (json.error == 0) {
+                        $('#modalTos').modal('hide');
+                    }
+                });
+            });
+            $('#modalTos').modal('show');
+        }
+    });
+    window.graficosCliente = {graficosCliente};
+    "use strict";
+    let e, o, r, s, t;
+    s = (isDarkStyle
+        ? ((e = config.colors_dark.cardColor), (o = config.colors_dark.headingColor), (r = config.colors_dark.textMuted), (t = config.colors_dark.bodyColor), config.colors_dark)
+        : ((e = config.colors.cardColor), (o = config.colors.headingColor), (r = config.colors.textMuted), (t = config.colors.bodyColor), config.colors)
+    ).borderColor;
+    const a = { series1: "#826af9", series2: "#d2b0ff", bg: "#f8d3ff" },
+        i = { series1: "#fee802", series2: "#3fd0bd", series3: "#826bf8", series4: "#2b9bf4" },
+        l = { series1: "#29dac7", series2: "#60f2ca", series3: "#a5f8cd" };
+    function n(e, o) {
+        let r = 0;
+        for (var s = []; r < e;) {
+            var t = "w" + (r + 1).toString(),
+                a = Math.floor(Math.random() * (o.max - o.min + 1)) + o.min;
+            s.push({ x: t, y: a }), r++;
+        }
+        return s;
+    }
+    var c = document.querySelector("#barChart"),
+        d = {
+            chart: { height: 400, type: "bar", stacked: false, parentHeightOffset: 0, toolbar: { show: !1 } },
+            dataLabels: { enabled: !1 },
+            stroke: { show: !1, curve: "straight" },
+            legend: { show: !0, position: "top", horizontalAlign: "start", labels: { colors: t, useSeriesColors: !1 } },
+            grid: { borderColor: s, xaxis: { lines: { show: !0 } } },
+            colors: [l.series3, l.series2, l.series1],
+            series: window.graficosCliente.principal.series,
+            /* [
+                { name: "Visits", data: [100, 120, 90, 170, 130, 160, 140, 240, 220, 180, 270, 280, 375] },
+                { name: "Clicks", data: [60, 80, 70, 110, 80, 100, 90, 180, 160, 140, 200, 220, 275] },
+                { name: "Sales", data: [20, 40, 30, 70, 40, 60, 50, 140, 120, 100, 140, 180, 220] },
+            ]
+            */
+            xaxis: {
+                categories: window.graficosCliente.principal.categorias,
+                /* ["7/12", "8/12", "9/12", "10/12", "11/12", "12/12", "13/12", "14/12", "15/12", "16/12", "17/12", "18/12", "19/12", "20/12"] */
+                axisBorder: { show: !1 },
+                axisTicks: { show: !1 },
+                labels: { style: { colors: r, fontSize: "13px" } },
+            },
+            yaxis: { labels: { style: { colors: r, fontSize: "13px" } }, max: 100 },
+            fill: { opacity: 1, type: "solid" },
+            tooltip: { shared: !1 },
+        },
+        c = (null !== c && new ApexCharts(c, d).render(), document.querySelector("#barChart"));
+
+    var c = document.querySelector("#lineAreaChart"),
+        d = {
+            chart: { height: 400, type: "area", parentHeightOffset: 0, toolbar: { show: !1 } },
+            dataLabels: { enabled: !1 },
+            stroke: { show: !1, curve: "straight" },
+            legend: { show: !0, position: "top", horizontalAlign: "start", labels: { colors: t, useSeriesColors: !1 } },
+            grid: { borderColor: s, xaxis: { lines: { show: !0 } } },
+            colors: [l.series3, l.series2, l.series1],
+            series: window.graficosCliente.porfechas.series,
+            xaxis: {
+                categories: window.graficosCliente.porfechas.categorias,
+                axisBorder: { show: !1 },
+                axisTicks: { show: !1 },
+                labels: { style: { colors: r, fontSize: "13px" } },
+            },
+            yaxis: { labels: { style: { colors: r, fontSize: "13px" } }, min: 0, max: 10 },
+            fill: { opacity: 1, type: "solid" },
+            tooltip: { shared: !1 },
+        },
+        c = (null !== c && new ApexCharts(c, d).render());
+
+    $(function () {
+        let t, a, n;
+        n = (isDarkStyle ? ((t = config.colors_dark.borderColor), (a = config.colors_dark.bodyBg), config.colors_dark) : ((t = config.colors.borderColor), (a = config.colors.bodyBg), config.colors)).headingColor;
+        var e,
+            s = $(".datatables-users"),
+            r = window.PathsDinamicos.raizPanel + "googl";
+        s.length &&
+            (e = s.DataTable({
+                ajax: window.PathsDinamicos.reprobadosJson,
+                columns: [{ data: "CURP" }, { data: "NOMBRE" }, { data: "APELLIDO PATERNO" }, { data: "APELLIDO MATERNO" }, { data: "PUESTO" }, { data: "CURSOS REPROBADOS" }],
+                order: [[1, "desc"]],
+                dom:
+                    '<"row mx-2"<"col-md-2"<"me-3"l>><"col-md-10"<"dt-action-buttons text-xl-end text-lg-start text-md-end text-start d-flex align-items-center justify-content-end flex-md-row flex-column mb-3 mb-md-0"fB>>>t<"row mx-2"<"col-sm-12 col-md-6"i><"col-sm-12 col-md-6"p>>',
+                language: {
+                    url: '/assets/sneat/vendor/libs/datatables-bs5/es-ES.json',
+                },
+                buttons: [
+                    {
+                        extend: "collection",
+                        className: "btn btn-outline-secondary dropdown-toggle mx-3",
+                        text: '<i class="bx bx-export me-1"></i>Exportar',
+                        buttons: [
+                            {
+                                extend: "print",
+                                text: '<i class="bx bx-printer me-2" ></i>Imprimir',
+                                className: "dropdown-item",
+                                exportOptions: {
+                                    columns: [1, 2, 3, 4, 5],
+                                    format: {
+                                        body: function (e, t, a) {
+                                            var n;
+                                            return e.length <= 0
+                                                ? e
+                                                : ((e = $.parseHTML(e)),
+                                                    (n = ""),
+                                                    $.each(e, function (e, t) {
+                                                        void 0 !== t.classList && t.classList.contains("user-name") ? (n += t.lastChild.firstChild.textContent) : void 0 === t.innerText ? (n += t.textContent) : (n += t.innerText);
+                                                    }),
+                                                    n);
+                                        },
+                                    },
+                                },
+                                customize: function (e) {
+                                    $(e.document.body).css("color", n).css("border-color", t).css("background-color", a),
+                                        $(e.document.body).find("table").addClass("compact").css("color", "inherit").css("border-color", "inherit").css("background-color", "inherit");
+                                },
+                            },
+                            {
+                                extend: "csv",
+                                text: '<i class="bx bx-file me-2" ></i>CSV',
+                                className: "dropdown-item",
+                                exportOptions: {
+                                    columns: [1, 2, 3, 4, 5],
+                                    format: {
+                                        body: function (e, t, a) {
+                                            var n;
+                                            return e.length <= 0
+                                                ? e
+                                                : ((e = $.parseHTML(e)),
+                                                    (n = ""),
+                                                    $.each(e, function (e, t) {
+                                                        void 0 !== t.classList && t.classList.contains("user-name") ? (n += t.lastChild.firstChild.textContent) : void 0 === t.innerText ? (n += t.textContent) : (n += t.innerText);
+                                                    }),
+                                                    n);
+                                        },
+                                    },
+                                },
+                            },
+                            {
+                                extend: "excel",
+                                text: '<i class="bx bxs-file-export me-2"></i>Excel',
+                                className: "dropdown-item",
+                                exportOptions: {
+                                    columns: [1, 2, 3, 4, 5],
+                                    format: {
+                                        body: function (e, t, a) {
+                                            var n;
+                                            return e.length <= 0
+                                                ? e
+                                                : ((e = $.parseHTML(e)),
+                                                    (n = ""),
+                                                    $.each(e, function (e, t) {
+                                                        void 0 !== t.classList && t.classList.contains("user-name") ? (n += t.lastChild.firstChild.textContent) : void 0 === t.innerText ? (n += t.textContent) : (n += t.innerText);
+                                                    }),
+                                                    n);
+                                        },
+                                    },
+                                },
+                            },
+                            {
+                                extend: "pdf",
+                                text: '<i class="bx bxs-file-pdf me-2"></i>PDF',
+                                className: "dropdown-item",
+                                exportOptions: {
+                                    columns: [1, 2, 3, 4, 5],
+                                    format: {
+                                        body: function (e, t, a) {
+                                            var n;
+                                            return e.length <= 0
+                                                ? e
+                                                : ((e = $.parseHTML(e)),
+                                                    (n = ""),
+                                                    $.each(e, function (e, t) {
+                                                        void 0 !== t.classList && t.classList.contains("user-name") ? (n += t.lastChild.firstChild.textContent) : void 0 === t.innerText ? (n += t.textContent) : (n += t.innerText);
+                                                    }),
+                                                    n);
+                                        },
+                                    },
+                                },
+                            },
+                            {
+                                extend: "copy",
+                                text: '<i class="bx bx-copy me-2" ></i>Copiar',
+                                className: "dropdown-item",
+                                exportOptions: {
+                                    columns: [1, 2, 3, 4, 5],
+                                    format: {
+                                        body: function (e, t, a) {
+                                            var n;
+                                            return e.length <= 0
+                                                ? e
+                                                : ((e = $.parseHTML(e)),
+                                                    (n = ""),
+                                                    $.each(e, function (e, t) {
+                                                        void 0 !== t.classList && t.classList.contains("user-name") ? (n += t.lastChild.firstChild.textContent) : void 0 === t.innerText ? (n += t.textContent) : (n += t.innerText);
+                                                    }),
+                                                    n);
+                                        },
+                                    },
+                                },
+                            },
+                        ],
+                    }
+                ],
+                responsive: {
+                    details: {
+                        display: $.fn.dataTable.Responsive.display.modal({
+                            header: function (e) {
+                                return "Details of " + e.data().full_name;
+                            },
+                        }),
+                        type: "column",
+                        renderer: function (e, t, a) {
+                            a = $.map(a, function (e, t) {
+                                return "" !== e.title ? '<tr data-dt-row="' + e.rowIndex + '" data-dt-column="' + e.columnIndex + '"><td>' + e.title + ":</td> <td>" + e.data + "</td></tr>" : "";
+                            }).join("");
+                            return !!a && $('<table class="table"/><tbody />').append(a);
+                        },
+                    },
+                }
+            })),
+            setTimeout(() => {
+                $(".dataTables_filter .form-control").removeClass("form-control-sm"), $(".dataTables_length .form-select").removeClass("form-select-sm");
+            }, 300);
+    });
+
+</script>

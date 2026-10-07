@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /administradores
+Allow: /
+
+Sitemap: https://tangoporteno.com.ar/sitemap.xml

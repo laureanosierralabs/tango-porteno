@@ -1,0 +1,89 @@
+<div class="content-wrapper">
+    <div class="container-xxl flex-grow-1 container-p-y">
+        <div class="card">
+            <h5 class="card-header d-flex">
+                <button class="add-new btn btn-primary ms-auto" data-bs-toggle="offcanvas"
+                    data-bs-target="#offcanvasAddUser" id="nuevoElemento"><i class="bx bx-plus me-0 me-sm-1"></i><span
+                        class="d-none d-sm-inline-block">Agregar
+                    </span></button>
+            </h5>
+            <div class="card-datatable table-responsive">
+                <table class="datatables-users table border-top">
+                    <thead>
+                        <tr>
+                            <th></th>
+                            <th>Nombre</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                </table>
+            </div>
+            <!-- Offcanvas to add new user -->
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasAddUser"
+                aria-labelledby="offcanvasAddUserLabel">
+                <div class="offcanvas-header">
+                    <h5 id="offcanvasAddUserLabel" class="offcanvas-title">Agregar</h5>
+                    <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas"
+                        aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body mx-0 flex-grow-0">
+                    <form class="add-new-user pt-0" id="formDinamico" data-bitdix="formulario"
+                        data-bd-url="{raizApi}{claseUrl}/guardar" data-callback="cerrarForm">
+                        <input type="hidden" name="idpublico" value="" />
+                        {lineasFormulario}
+                        <button type="submit" class="btn btn-primary me-sm-3 me-1 data-submit">Enviar</button>
+                        <button type="reset" class="btn btn-label-secondary"
+                            data-bs-dismiss="offcanvas">Cancelar</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+
+
+    </div>
+    <!-- / Content -->
+
+    <div class="content-backdrop fade"></div>
+</div>
+<!-- Content wrapper -->
+<script>
+    function cerrarForm(e, json) {
+        if (json.error == 0) {
+            $('#offcanvasAddUser form')[0].reset();
+            $('#offcanvasAddUser [name="idpublico"]').val('');
+            $('#offcanvasAddUser form img').each(function () {
+                $(this).attr('src', '');
+            });
+            refrescarTabla();
+            $('#offcanvasAddUser').offcanvas('hide');
+        }
+    }
+    function verEdicion(e, json) {
+        var datos = json.datos;
+        $('#offcanvasAddUser form').find('input,select,textarea').each(function () {
+            var name = $(this).attr('name');
+            if ($(this).is('[type="radio"]')) {
+                $(this).prop('checked', datos[name] == $(this).val());
+            } else if ($(this).is('[type="checkbox"]')) {
+                console.log(name, datos[name],datos);
+                $(this).prop('checked', datos[name] == $(this).val());
+            } else {
+                $(this).val(datos[name]);
+            }
+        });
+        $('#offcanvasAddUser form').find('[data-imagen]').each(function () {
+            var name = $(this).attr('data-imagen');
+            $(this).attr('src', $(this).attr('data-base') + 'mini/' + $(this).attr('data-etiqueta') + '/' + datos[name]);
+        });
+        $('#offcanvasAddUser form').find('[data-adjunto]').each(function () {
+            var name = $(this).attr('data-adjunto');
+            $(this).attr('href', $(this).attr('data-raiz') + datos[name]);
+        });
+        $('#offcanvasAddUser').offcanvas('show');
+        abrirEditorQuill();
+    }
+    function refrescarTabla() {
+        $('.datatables-users').DataTable().ajax.reload();
+    }
+</script>

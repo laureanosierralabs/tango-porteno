@@ -1,0 +1,73 @@
+<!-- Activity Timeline -->
+<div class="card mb-4">
+    <h5 class="card-header d-flex"><span>Incidentes de disciplina del usuario</span>
+        <button class="add-new btn btn-primary ms-auto" data-bs-toggle="offcanvas" data-bs-target="#offcanvasAddUser"><i
+                class="bx bx-plus me-0 me-sm-1"></i><span class="d-none d-sm-inline-block">Agregar
+                incidente</span></button>
+    </h5>
+    <div class="card-body">
+        <ul class="timeline">
+            {{/bloqueDisciplinaIncidentes}}
+            <li class="timeline-item timeline-item-transparent">
+                <span class="timeline-point timeline-point-primary"></span>
+                <div class="timeline-event">
+                    <div class="timeline-header mb-1">
+                        <h6 class="mb-0">{tipoNombre}</h6>
+                        <small class="text-muted">{fechaLegible}</small>
+                    </div>
+                    <p class="mb-2">{detalles}</p>
+                </div>
+            </li>
+            {{/bloqueDisciplinaIncidentes}}
+            <li class="timeline-end-indicator">
+                <i class="bx bx-check-circle"></i>
+            </li>
+        </ul>
+    </div>
+</div>
+<!-- /Activity Timeline -->
+
+<!-- Offcanvas to add new user -->
+<div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasAddUser" aria-labelledby="offcanvasAddUserLabel">
+    <div class="offcanvas-header">
+        <h5 id="offcanvasAddUserLabel" class="offcanvas-title">Agregar incidente</h5>
+        <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body mx-0 flex-grow-0">
+        <form class="add-new-user pt-0" id="addNewUserForm" data-bd-url="{raizApi}incidentes/guardar">
+            <div class="mb-3">
+                <label class="form-label" for="add-user-fullname">Nombre completo</label>
+                <input type="text" class="form-control" readonly="true" disabled id="add-user-fullname"
+                    placeholder="John Doe" value="{colaborador_full_name}" name="userFullname" aria-label="John Doe" />
+            </div>
+            <div class="mb-3">
+                <input name="empleado_idp" value="{colaborador_id}" type="hidden" />
+                <label class="form-label" for="user-plan">Tipo</label>
+                <select id="user-plan" class="form-select" name="tipo">
+                    <option value="">Elegir</option>
+                    <option value="1">Llegada tarde</option>
+                    <option value="2">Salida temprano</option>
+                    <option value="3">Ausencia</option>
+                    <option value="4">Indisciplina</option>
+                </select>
+            </div>
+            <div class="mb-3">
+                <label class="form-label" for="add-user-fecha">Fecha</label>
+                <input type="date" class="form-control" id="add-user-fecha" placeholder="John Doe" value="" name="fecha"
+                    aria-label="John Doe" />
+            </div>
+            <div class="mb-3">
+                <label class="form-label" for="add-user-email">Comentario</label>
+                <textarea type="text" id="add-user-email" class="form-control" placeholder="Detalle del incidente"
+                    name="detalles"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary me-sm-3 me-1 data-submit">Guardar</button>
+            <button type="reset" class="btn btn-label-secondary" data-bs-dismiss="offcanvas">Cancelar</button>
+        </form>
+    </div>
+</div>
+<script>
+    function initSeccion() {
+        $('#addNewUserForm').bitdix('formulario', { reset: true });
+    }
+</script>

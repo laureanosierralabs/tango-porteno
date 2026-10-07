@@ -1,0 +1,132 @@
+<div id="internaGastronomia" class="py-3">
+    <div class="text-center px-2 py-3">
+        <div class=" d-flex">
+            <h1 class="fs-0 tp-titulo-interno tp-ab-h1 mx-auto">
+                {txtgastronomiaTitulo}
+            </h1>
+        </div>
+    </div>
+    <img alt="gastronomia mobile hero" src="{raiz}{imgMgastronomiaHero}?tipo=heroM" class="d-block d-lg-none w-100 mb-3" />
+    <img alt="gastronomia desktop hero" src="{raiz}{imgDgastronomiaHero}?tipo=heroD" class="d-none d-lg-block w-100 mb-3" />
+    <div class="container my-5">
+        <p class="text-light  text-center tp-m-h3">{txtgastronomia3menu}</p>
+        <div class="row justify-content-center g-1 g-lg-4 align-items-center">
+            {{/bloqueMenus}}
+            <div class="separadorG col-auto">
+                <img alt="gastronomia desktop separador" src="{raiz}{imgDgSeparador}?tipo=webp" class="d-none d-lg-block img-fluid" />
+                <img alt="gastronomia mobile separador" src="{raiz}{imgMgSeparador}?tipo=webp" class="d-block d-lg-none img-fluid" />
+            </div>
+            <div class="pastillaG text-center col-auto col-lg-auto">
+                <div class="d-flex h-100 flex-column">
+                    <h3 class="fs-0 tp-titulo-b mt-auto mb-0 tp-ab-h2">{txtgMenu{numero}}</h3>
+                </div>
+            </div>
+            {{/bloqueMenus}}
+        </div>
+    </div>
+    <div class="container my-5">
+        <h2 class="text-light  text-center mb-4 tp-m-h3">{txtgastronomiaNombres}</h2>
+        <p class="text-gg  text-center fw-bold  tp-m-h3"><a href="https://linktr.ee/tangoporteno" target="_blank">&gt;
+                {txtgastronomiaConoce}</a></p>
+    </div>
+    <div class="bgVaridad" data-bg-sm="{raiz}{imgMgastronomiaFondo}?tipo=webp" data-bg-lg="{raiz}{imgDgastronomiaFondo}?tipo=webp">
+        <div class="container my-5">
+            <div class="my-slider">
+                {{/bloqueSlidesInternaG1}}
+                <div>
+                    <div class="imgTNS">
+                        <img alt="gastronomia mobile interna slide {numero}" src="{raiz}{imgMgastronomiaInternaSlide{numero}}?tipo=gastronomiaMC"
+                            class="d-block d-lg-none w-100 imgBorde" />
+                        <img alt="gastronomia desktop interna slide {numero}" src="{raiz}{imgDgastronomiaInternaSlide{numero}}?tipo=gastronomiaDC"
+                            class="d-none d-lg-block w-100 imgBorde" />
+                    </div>
+                </div>
+                {{/bloqueSlidesInternaG1}}
+            </div>
+            <div class="navsTNS d-flex justify-content-center mt-2">
+                {{/bloqueSlidesInternaG2}}
+                <div class="navsTNSdot"></div>
+                {{/bloqueSlidesInternaG2}}
+            </div>
+            <div class="d-none"><i class="stop-button">stop-button</i></div>
+            <script>
+                function initSeccion() {
+                    var slider = tns({
+                        container: '.my-slider',
+                        autoplay: true,
+                        controls: false,
+                        navContainer: '.navsTNS',
+                        autoplayButton: '.stop-button',
+                        items: 1,
+                        slideBy: 1,
+                        gutter: 10,
+                    });
+                }
+            </script>
+        </div>
+    </div>
+    <div class="container my-5">
+        <div class="text-center px-2 py-3">
+            <h3 class="fs-0 tp-titulo-interno tp-ab-h2">
+                {txtgastronomiaStaff}
+            </h3>
+        </div>
+        <img alt="gastronomia mobile staff" src="{raiz}{imgMgastronomiaStaff}?tipo=gastronomiaMC" class="d-block d-lg-none w-100 mb-3 imgBorde" />
+        <img alt="gastronomia desktop staff" src="{raiz}{imgDgastronomiaStaff}?tipo=gastronomiaDC" class="d-none d-lg-block w-100 mb-3 imgBorde" />
+        <div class="my-5">
+            <p class="text-light  text-center tp-m-h3">{txtgastronomiaPlato}</p>
+        </div>
+    </div>
+    <div class="container my-5" id="sliderStaffGastronomia">
+        <div class="text-center">
+            <img alt="gastronomia mobile miscelanea" src="{raiz}{imgMgastronomiaMiscelanea}?tipo=webp" class="mx-auto d-block d-lg-none img-fluid mb-3" />
+            <img alt="gastronomia desktop miscelanea" src="{raiz}{imgDgastronomiaMiscelanea}?tipo=webp" class="mx-auto d-none d-lg-block img-fluid mb-3" />
+        </div>
+        <div class="my-4">
+            <div id="carousel" class="carousel slide">
+                <div class="carousel-inner">
+                    {{/bloqueSliderStaff}}
+                    {{/bloqueImagenes}}
+                    <div class="carousel-item {active}">
+                        <div class="d-block w-100">
+                            <img alt="gastronomia mobile slider staff {numero}" src="{raiz}{imgMgastronomiaSliderStaff{numero}}?tipo=gastronomiaMC"
+                                class="d-block d-lg-none w-100">
+                            <img alt="gastronomia desktop slider staff {numero}" src="{raiz}{imgDgastronomiaSliderStaff{numero}}?tipo=gastronomiaDC"
+                                class="d-none d-lg-block w-100">
+                            <div class="carousel-caption d-flex flex-column bg-bordo-t">
+                                <div class="my-auto w-50">
+                                    <img alt="gastronomia mobile slider staff icon {numero}" src="{raiz}{imgMgastronomiaSliderStaffIcono{numero}}?tipo=webp"
+                                        class="d-inline-block d-lg-none img-fluid">
+                                    <img alt="gastronomia desktop slider staff icon {numero}" src="{raiz}{imgDgastronomiaSliderStaffIcono{numero}}?tipo=webp"
+                                        class="d-none d-lg-inline-block img-fluid">
+                                    <h3 class=" tp-titulo mt-3 mb-1 tp-ab-h3">
+                                        {txtgastronomiaSliderStaffDorado{numero}}
+                                    </h3>
+                                    <p class="text-light  text-center mb-0 fst-italic  tp-m-h3">
+                                        {txtgastronomiaSliderStaffBlanco{numero}}</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    {{/bloqueImagenes}}
+                    {{/bloqueSliderStaff}}
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev">
+                    <i class="bi bi-chevron-left"></i>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next">
+                    <i class="bi bi-chevron-right"></i>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+        <div class="text-center">
+            <img alt="gastronomia mobile miscelanea" src="{raiz}{imgMgastronomiaMiscelanea}?tipo=webp"
+                class="rotate-180 mx-auto d-block d-lg-none img-fluid mb-3" />
+            <img alt="gastronomia desktop miscelanea" src="{raiz}{imgDgastronomiaMiscelanea}?tipo=webp"
+                class="rotate-180 mx-auto d-none d-lg-block img-fluid mb-3" />
+        </div>
+    </div>
+    {ctaNS}
+</div>

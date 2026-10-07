@@ -1,0 +1,80 @@
+<div id="internaNS" class="py-3">
+    <div class="container">
+        <div class="row justify-content-center align-items-center">
+            <div class="col-lg-12">
+                <div class="text-center px-2 py-3">
+                    <h3 class="fs-0 tp-titulo-interno">
+                        {txtnsTitulo}
+                    </h3>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="bg-ns bgVaridadAfter"
+    style="--bg-sm: url('{raiz}{imgMNuestroShowTrama}'); --bg-lg: url('{raiz}{imgDNuestroShowTrama}');">
+        <div class="container my-5 px-0">
+            <div class="row justify-content-center g-1 g-lg-4 mx-0">
+                {{/bloquePastillas}}
+                <div class="separador col-auto">
+                    <img src="{raiz}assets/img/linea_nuestro_show.png" class="img-fluid" />
+                </div>
+                <div class="corte w-100">
+                    <hr class="mt-gg" />
+                </div>
+                <div class="pastillaNS text-center col-5 col-lg-2">
+                    <div class="d-flex h-100 flex-column">
+                        <h3 class="fs-1 tp-titulo mt-auto">{txtnsPastilla{numero}Dorado}</h3>
+                        <h5 class="fs-5 text-light mb-auto">{txtnsPastilla{numero}Blanco}</h5>
+                    </div>
+                </div>
+                {{/bloquePastillas}}
+            </div>
+        </div>
+        <div class="py-5">
+            {sliderNS}
+        </div>
+    </div>
+    <div class="container my-5">
+        <div class="row text-center justify-content-center g-3 g-lg-5">
+            <div class="col-lg-12">
+                <div class="row text-center justify-content-center">
+                    <div class="col-lg-5">
+                        <p class="tp-texto">{txtnsRecorre}</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="row row-cols-lg-3 jutify-content-center align-items-end g-3">
+                    <div class="col">
+                        <div class="ratio ratio-4x3">
+                            <div class="d-flex align-items-end justify-content-center">
+                                <img src="{raiz}assets/img/icono_horario.png" class="img-fluid mb-2" />
+                            </div>
+                        </div>
+                        <p class="tp-epigrafe">{txtnsHorario}</p>
+                    </div>
+                    <div class="col">
+                        <div class="ratio ratio-4x3">
+                            <div class="d-flex align-items-end justify-content-center">
+                                <img src="{raiz}assets/img/icono_cena.png" class="img-fluid mb-2" />
+                            </div>
+                        </div>
+                        <p class="tp-epigrafe">{txtnsCena}</p>
+                    </div>
+                    <div class="col">
+                        <div class="ratio ratio-4x3">
+                            <div class="d-flex align-items-end justify-content-center">
+                                <img src="{raiz}assets/img/icono_show.png" class="img-fluid mb-2" />
+                            </div>
+                        </div>
+                        <p class="tp-epigrafe">{txtnsShow}</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-12">
+                <a href="{raiz}compra" class="btn btn-warning btn-sm btn-tg mt-2">{txtnsCompra}</a>
+            </div>
+        </div>
+    </div>
+    {ctaG}
+</div>

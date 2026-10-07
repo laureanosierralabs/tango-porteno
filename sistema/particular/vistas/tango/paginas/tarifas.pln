@@ -1,0 +1,166 @@
+<div id="internaTarifas" class="py-3">
+    <div class="container px-5 mb-5">
+        <div class="row justify-content-center align-items-center gx-5">
+            <div class="col-lg-auto">
+                <h3 class="fs-0 tp-titulo-interno">
+                    {txttarifasTitulo}
+                </h3>
+            </div>
+            <div class="col-lg-auto">&nbsp;</div>
+            <div class="col-lg-auto">
+                <hr class="mt-gg" />
+                <p class="text-light fs-3 fst-italic text-center">{txttarifasSubtitulo}
+                </p>
+                <div class="bgVaridadAfter"
+                    style="--bg-sm: url('{raiz}{imgMtarifasSubtituloRecursoAbajo}'); --bg-lg: url('{raiz}{imgDtarifasSubtituloRecursoAbajo}');">
+                    <hr class="mt-gg" />
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="sliderHeroTarifas" class="container">
+        <div id="carousel" class="carousel slide">
+            <div class="carousel-inner">
+                {{/bloqueSliderHero}}
+                {{/bloqueImagenes}}
+                <div class="carousel-item {active}">
+                    <div class="d-block w-100">
+                        <img src="{raiz}{imgMtarifasSlider{numero}}" class="d-block d-lg-none w-100" alt="...">
+                        <img src="{raiz}{imgDtarifasSlider{numero}}" class="d-none d-lg-block w-100" alt="...">
+                        <div class="bg-bordo p-5">
+                            <div class="row justify-content-around gx-0">
+                                <div class="col-lg-auto text-center">
+                                    <div
+                                        class="d-flex flex-lg-column align-items-center justify-content-start  flex-wrap">
+                                        <p class="text-light mb-0">
+                                            {txttarifasSliderSup{numero}}</p>
+                                        <p class="ff-ab text-gg fs-2 mb-0 mx-lg-4 mt-1 mt-lg-0">
+                                            {txttarifasSliderNombre{numero}}</p>
+                                        <div class="d-none d-lg-block">
+                                            <img src="{raiz}{imgDtarifasCorte}"
+                                                class="d-none d-lg-inline-block img-fluid" alt="...">
+                                        </div>
+                                        <p class="text-light mb-0 fs-5 mt-lg-3">
+                                            {txttarifasSliderPrecio{numero}}</p>
+                                    </div>
+                                </div>
+                                <div class="col-lg-auto text-center">
+                                    <div class="vr-gg"></div>
+                                </div>
+                                <div class="col-lg-9 text-start">
+                                    <p class="text-light mt-2 mt-lg-0">
+                                        {txttarifasSliderTexto{numero}}</p>
+                                    <a href="{raizPanel}gastronomia"
+                                        class="btn btn-warning btn-sm btn-tg mt-2 me-3">{txttarifasMenu}</a>
+                                    <a href="{raizPanel}comprar"
+                                        class="btn btn-warning btn-sm btn-tg mt-2 me-3">{txttarifasComprar}</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                {{/bloqueImagenes}}
+                {{/bloqueSliderHero}}
+            </div>
+            <button class="carousel-control-prev d-none d-lg-flex" type="button" data-bs-target="#carousel"
+                data-bs-slide="prev">
+                <i class="fa-solid fa-chevron-left"></i>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next d-none d-lg-flex" type="button" data-bs-target="#carousel"
+                data-bs-slide="next">
+                <i class="fa-solid fa-chevron-right"></i>
+                <span class="visually-hidden">Next</span>
+            </button>
+            <div class="carousel-indicators">
+                {{/bloqueSliderHero2}}
+                {{/bloqueImagenes}}
+                <button type="button" data-bs-target="#carousel" data-bs-slide-to="{indice}" class="{active}" {current}
+                    aria-label="Slide 1"></button>
+                {{/bloqueImagenes}}
+                {{/bloqueSliderHero2}}
+            </div>
+        </div>
+    </div>
+    <div class="my-5">
+        <div class="tarifasClases mb-4">
+            <img src="{raiz}{imgMtarifaClase}" class="d-block d-lg-none w-100 mb-3" />
+            <img src="{raiz}{imgDtarifaClase}" class="d-none d-lg-block w-100 mb-3" />
+            <div class="tituloClase d-flex flex-lg-column">
+                <h3 class="fs-0 ff-ab my-auto text-gg text-center w-100">
+                    {txttarifasClase}
+                </h3>
+            </div>
+        </div>
+        <div class="py-5 container">
+            <div class="row justify-content-between">
+                <div class="col-lg-5">
+                    <div class="row align-items-center mb-4 gy-4 justify-content-center">
+                        <div class="col-auto col-lg-5 order-2 order-lg-1">
+                            <p class="text-light text-center text-lg-end fs-5 mb-0">{txttarifasClaseHorario}</p>
+                            <p class="text-light text-center text-lg-end fs-5 mb-0 d-lg-none">{txttarifasClaseDuracion}</p>
+                        </div>
+                        <div class="col-2 order-1 order-lg-2">
+                            <img src="{raiz}{imgMtarifaReloj}" class="d-block d-lg-none img-fluid mx-auto" alt="...">
+                            <img src="{raiz}{imgDtarifaReloj}" class="d-none d-lg-block img-fluid mx-auto" alt="...">
+                        </div>
+                        <div class="col-10 col-lg-5 order-3 d-none d-lg-block">
+                            <p class="text-light text-start fs-5 mb-0">{txttarifasClaseDuracion}</p>
+                        </div>
+                        <div class="col-12 mt-1 order-4">
+                            <div class="bgVaridadAfter"
+                                style="--bg-sm: url('{raiz}{imgMtarifasSubtituloRecursoAbajo}'); --bg-lg: url('{raiz}{imgDtarifasSubtituloRecursoAbajo}');">
+                                <hr class="mt-gg" />
+                            </div>
+                        </div>
+                        <div class="col-12 order-5">
+                            <p class="text-light text-center mb-0">{txttarifasClaseDictada}</p>
+                        </div>
+                        <div class="col-12 order-6 text-center">
+                            <a href="{raizPanel}comprar" class="btn btn-warning btn-tg mx-auto">{txttarifasClaseComprar}</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    {{/bloqueClaseInfo}}
+                    <div class="row align-items-center mb-5">
+                        <div class="col-3">
+                            <img src="{raiz}{imgMtarifaClaseIcono{numero}}" class="d-block d-lg-none img-fluid ms-auto"
+                                alt="...">
+                            <img src="{raiz}{imgDtarifaClaseIcono{numero}}" class="d-none d-lg-block img-fluid ms-auto"
+                                alt="...">
+                        </div>
+                        <div class="col-9">
+                            <p class="text-light text-start mb-0">{txttarifasClaseTexto{numero}}</p>
+                        </div>
+                    </div>
+                    {{/bloqueClaseInfo}}
+                </div>
+            </div>
+        </div>
+        <div class="py-5 container">
+            <h3 class="fs-0 tp-titulo-interno">
+                {txttarifasInformacion}
+            </h3>
+            <div class="bgVaridadAfter"
+                style="--bg-sm: url('{raiz}{imgMtarifasSubtituloRecursoAbajo}'); --bg-lg: url('{raiz}{imgDtarifasSubtituloRecursoAbajo}');">
+                <hr class="mt-gg" />
+            </div>
+            <div class="row align-items-center gy-5 mt-5 gx-4">
+                {{/bloqueInfo}}
+                <div class="col-4 col-lg-2">
+                    <img src="{raiz}{imgMtarifaInfoIcono{numero}}" class="d-block d-lg-none img-fluid mx-auto"
+                        alt="...">
+                    <img src="{raiz}{imgDtarifaInfoIcono{numero}}" class="d-none d-lg-block img-fluid mx-auto"
+                        alt="...">
+                </div>
+                <div class="col-8 col-lg-10">
+                    <p class="text-gg ff-ab fs-1 text-start mb-0">{txttarifasInfoTitulo{numero}}</p>
+                    <p class="text-light text-start">{txttarifasInfoTexto{numero}}</p>
+                    <p class="text-light text-start small fst-italic">{txttarifasInfoSub{numero}}</p>
+                </div>
+                {{/bloqueInfo}}
+            </div>
+        </div>
+    </div>
+</div>

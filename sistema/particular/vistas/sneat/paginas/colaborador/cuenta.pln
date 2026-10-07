@@ -1,0 +1,50 @@
+<!-- Activity Timeline -->
+<div class="card mb-4">
+    <h5 class="card-header">Línea de tiempo de actividades del usuario</h5>
+    <div class="card-body">
+        <ul class="timeline">
+            {{/bloqueVioCalendario}}
+            <li class="timeline-item timeline-item-transparent">
+                <span class="timeline-point timeline-point-primary"></span>
+                <div class="timeline-event">
+                    <div class="timeline-header mb-1">
+                        <h6 class="mb-0">Visto</h6>
+                        <small class="text-muted">Hace {colaborador_calendario_dias} días</small>
+                    </div>
+                    <p class="mb-2">Documentación</p>
+                    <div class="d-flex">
+                        <a href="{raizPanel}calendario/{colaborador_id}" class="me-3" target="_blank">
+                            <img src="{raiz}assets/sneat/img/icons/misc/pdf.png" alt="PDF image" width="15"
+                                class="me-2">
+                            <span class="fw-bold text-body">Calendario de grupo {colaborador_grupo}</span>
+                        </a>
+                    </div>
+                </div>
+            </li>
+            {{/bloqueVioCalendario}}
+            {{/bloqueAceptoTos}}
+            <li class="timeline-item timeline-item-transparent">
+                <span class="timeline-point timeline-point-primary"></span>
+                <div class="timeline-event">
+                    <div class="timeline-header mb-1">
+                        <h6 class="mb-0">Leído y aceptado</h6>
+                        <small class="text-muted">Hace {colaborador_tos_dias} días</small>
+                    </div>
+                    <p class="mb-2">Documentación</p>
+                    <div class="d-flex">
+                        <a href="{raiz}assets/descargas/larpi.pdf" class="me-3" target="_blank">
+                            <img src="{raiz}assets/sneat/img/icons/misc/pdf.png" alt="PDF image" width="15"
+                                class="me-2">
+                            <span class="fw-bold text-body">Autoridades y Responsabilidades </span>
+                        </a>
+                    </div>
+                </div>
+            </li>
+            {{/bloqueAceptoTos}}
+            <li class="timeline-end-indicator">
+                <i class="bx bx-check-circle"></i>
+            </li>
+        </ul>
+    </div>
+</div>
+<!-- /Activity Timeline -->

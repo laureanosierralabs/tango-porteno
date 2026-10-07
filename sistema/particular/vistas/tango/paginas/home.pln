@@ -1,0 +1,149 @@
+<div id="hero">
+    <div class="">
+        <div class="w-100 mb-3">
+            <video class="w-100" controls autoplay muted>
+                <source src="{raiz}assets/tp-sm.mp4" type="video/mp4" media="all and (max-width: 480px)">
+                <source src="{raiz}assets/tp-lg.mp4" type="video/mp4"> 
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        <div class="container-fluid">
+            <div id="carousel" class="carousel slide">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="d-block w-100">
+                            <div class="text-center px-5 py-3">
+                                <h3 class="tp-titulo">
+                                    {txthomeDistinguida}
+                                </h3>
+                                <p class="tp-texto fs-3">{txthomeCorazon}</p>
+                                <a href="{raiz}" class="btn btn-warning btn-sm btn-tg mt-2">{txthomeComprarOnline}</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="d-block w-100">
+                            <div class="text-center px-5 py-3">
+                                <h3 class="h4 text-light">
+                                    {txthomeAccesibilidades}
+                                </h3>
+                                <div
+                                    class="row row-cols-2 row-cols-lg-4 jutify-content-between align-items-center mt-3">
+                                    <div class="col">
+                                        <img src="{raiz}assets/img/icono_ascensor.png" class="img-fluid" />
+                                        <p class="tp-epigrafe">{txthomeAscensor}</p>
+                                    </div>
+                                    <div class="col">
+                                        <img src="{raiz}assets/img/icono_silla_de_ruedas.png" class="img-fluid" />
+                                        <p class="tp-epigrafe">{txthomeSilla}</p>
+                                    </div>
+                                    <div class="col">
+                                        <img src="{raiz}assets/img/icono_aro_magnetico.png" class="img-fluid" />
+                                        <p class="tp-epigrafe">{txthomeAro}</p>
+                                    </div>
+                                    <div class="col">
+                                        <img src="{raiz}assets/img/icono_perros_asistencia.png" class="img-fluid" />
+                                        <p class="tp-epigrafe">{txthomePerros}</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev">
+                    <i class="fa-solid fa-chevron-left"></i>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next">
+                    <i class="fa-solid fa-chevron-right"></i>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="nuestroShow" class="py-3">
+    <div class="text-center px-2 py-3">
+        <h3 class="tp-titulo">
+            {txthomeShow}
+        </h3>
+        <p class="tp-texto fs-3">{txthomeExperiencia}</p>
+    </div>
+    {sliderNS}
+</div>
+<div class="container py-lg-5">
+    <div id="gastronomia" class="py-3">
+        <div class="row g-3 gx-lg-5 align-items-center">
+            <div class="col-lg-4">
+                <h3 class="tp-titulo text-start">
+                    {txthomeGastronomia}
+                </h3>
+                <p class="tp-texto fs-5">{txthomeCarta}</p>
+                <div class="d-flex mb-3 mt-3 justify-content-center align-items-center">
+                    <div>
+                        <img src="{raiz}{imgMhomeGastronomiaIcono1}" class="d-block d-lg-none img-fluid mx-auto" />
+                        <img src="{raiz}{imgDhomeGastronomiaIcono1}" class="d-none d-lg-block img-fluid mx-auto" />
+                        <div class="w-100 my-1"></div>
+                        <img src="{raiz}{imgMhomeGastronomiaIcono2}" class="d-block d-lg-none img-fluid mx-auto" />
+                        <img src="{raiz}{imgDhomeGastronomiaIcono2}" class="d-none d-lg-block img-fluid mx-auto" />
+                    </div>
+                    <div class="ms-3">
+                        <p class="tp-texto text-start mb-0">{txthomeVeggie}
+                        </p>
+                    </div>
+                </div>
+                <div class="text-start px-2 pb-3 d-none d-lg-block">
+                    <a href="{raiz}" class="btn btn-warning btn-sm btn-tg mt-3">{txthomeConoceMenu}</a>
+                </div>
+            </div>
+            <div class="col-lg-8">
+                <div id="carouselG" class="carousel slide">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active px-2 px-lg-4">
+                            <img src="{raiz}{imgMhomeGSlide1}" class="d-block d-lg-none w-75 mx-auto" />
+                            <img src="{raiz}{imgDhomeGSlide1}" class="d-none d-lg-block w-75 mx-auto" />
+                        </div>
+                        <div class="carousel-item px-2 px-lg-4">
+                            <img src="{raiz}{imgMhomeGSlide2}" class="d-block d-lg-none w-75 mx-auto" />
+                            <img src="{raiz}{imgDhomeGSlide2}" class="d-none d-lg-block w-75 mx-auto" />
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselG"
+                        data-bs-slide="prev">
+                        <i class="fa-solid fa-chevron-left"></i>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselG"
+                        data-bs-slide="next">
+                        <i class="fa-solid fa-chevron-right"></i>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+            <div class="col-12 d-lg-none">
+                <div class="text-center px-2 py-3">
+                    <a href="{raizPanel}gastronomia" class="btn btn-warning btn-sm btn-tg mt-2">{txthomeConoceMenu}</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="marcasFooter">
+    <div class="text-center py-3">
+        <div class="px-3">
+            <h3 class="tp-titulo mb-3">
+                {txtpieEmpresas}
+            </h3>
+        </div>
+        <div id="marcas" class="px-5 py-2">
+            <div class="container-xxl px-0">
+                <div class="row row-cols-5 row-cols-lg-10 justify-content-center align-items-center">
+                    <div class="col"><img src="{raiz}assets/img/marca-1.png" class="img-fluid" /></div>
+                    <div class="col"><img src="{raiz}assets/img/marca-2.png" class="img-fluid" /></div>
+                    <div class="col"><img src="{raiz}assets/img/marca-3.png" class="img-fluid" /></div>
+                    <div class="col"><img src="{raiz}assets/img/marca-4.png" class="img-fluid" /></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

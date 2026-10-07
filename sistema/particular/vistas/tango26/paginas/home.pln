@@ -1,0 +1,320 @@
+<svg class="simbolos" aria-hidden="true" focusable="false">
+    <defs>
+        <linearGradient id="medalla-fondo" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#4E0C1C" />
+            <stop offset="1" stop-color="#1F020A" />
+        </linearGradient>
+        <symbol id="medalla-marco" viewBox="0 0 88 88">
+            <polygon points="27,1.5 61,1.5 86.5,27 86.5,61 61,86.5 27,86.5 1.5,61 1.5,27" fill="none" stroke="#C9A45C" stroke-width="1.2" />
+            <polygon points="29.5,7 58.5,7 81,29.5 81,58.5 58.5,81 29.5,81 7,58.5 7,29.5" fill="url(#medalla-fondo)" stroke="#C9A45C" stroke-opacity=".55" stroke-width="1" />
+        </symbol>
+        <symbol id="cresta" viewBox="0 0 132 16">
+            <path d="M0 8h46M86 8h46" stroke="#C9A45C" stroke-width="1" />
+            <path d="M46 5.5l2.5 2.5-2.5 2.5-2.5-2.5zM86 5.5l2.5 2.5-2.5 2.5-2.5-2.5z" fill="#C9A45C" />
+            <path d="M55 2.5Q66 .5 77 2.5L72 14.5H60z" fill="none" stroke="#C9A45C" stroke-width="1.1" />
+            <path d="M62.5 4.5v8M66 4v8.5M69.5 4.5v8" stroke="#C9A45C" stroke-width="1.1" />
+        </symbol>
+        <symbol id="sol" viewBox="0 0 200 400">
+            <g id="sol-cuarto">
+            <path d="M0 200V170A30 30 0 0 1 30 200Z" fill="#C9A45C" />
+            <path d="M0 160A40 40 0 0 1 40 200" fill="none" stroke="#C9A45C" stroke-width="1.2" />
+            <g fill="#C9A45C">
+                <path d="M49.9 196.3L177.9 192.9L183.3 184L176.4 176.2L49.7 194.9Z" />
+                <path d="M45.6 179.5L164.7 132.5L166.8 122.2L157.6 117.3L45 178.2Z" />
+                <path d="M35.8 165.1L131.7 80.2L130.1 69.9L119.8 68.3L34.9 164.2Z" />
+                <path d="M21.8 155L82.7 42.4L77.8 33.2L67.5 35.3L20.5 154.4Z" />
+                <path d="M5.1 150.3L23.8 23.6L16 16.7L7.1 22.1L3.7 150.1Z" />
+                <path d="M193.3 180.1l3 3-3 3-3-3zM175.8 115l3 3-3 3-3-3zM137.2 59.8l3 3-3 3-3-3zM82 21.2l3 3-3 3-3-3zM16.9 3.7l3 3-3 3-3-3z" />
+            </g>
+            <g fill="#C9A45C" fill-opacity=".55">
+                <path d="M48.5 187.7L128.7 170.5L131.4 164.8L126.2 161.2L48.1 186.4Z" />
+                <path d="M41.4 171.9L110.8 128.3L111.4 122L105.3 120.4L40.6 170.8Z" />
+                <path d="M29.2 159.4L79.6 94.7L78 88.6L71.7 89.2L28.1 158.6Z" />
+                <path d="M13.6 151.9L38.8 73.8L35.2 68.6L29.5 71.3L12.3 151.5Z" />
+            </g>
+            </g>
+            <use href="#sol-cuarto" transform="matrix(1 0 0 -1 0 400)" />
+        </symbol>
+    </defs>
+</svg>
+
+<section class="hero" aria-labelledby="hero-titulo" data-hero>
+    <div class="hero__medio">
+        <picture>
+            <source media="(max-width: 767px)" srcset="{srcsetMinicioHero}" sizes="100vw">
+            <img class="hero__poster" src="{srcDinicioHero}" srcset="{srcsetDinicioHero}" sizes="100vw" width="1920" height="1080" alt="{txtinicioAltHeroNNL}" fetchpriority="high">
+        </picture>
+        <video class="hero__video" muted playsinline loop preload="none" aria-hidden="true" tabindex="-1" data-video-d="{videoHeroD}" data-video-m="{videoHeroM}"></video>
+    </div>
+    <div class="hero__velo" aria-hidden="true"></div>
+    <div class="telon-principal telon-principal--izq" aria-hidden="true">
+        <span class="pliegue" style="--i: 0"><span class="pliegue__arriba"></span><span class="pliegue__abajo"></span></span>
+        <span class="pliegue" style="--i: 1"><span class="pliegue__arriba"></span><span class="pliegue__abajo"></span></span>
+        <span class="pliegue" style="--i: 2"><span class="pliegue__arriba"></span><span class="pliegue__abajo"></span></span>
+        <span class="pliegue" style="--i: 3"><span class="pliegue__arriba"></span><span class="pliegue__abajo"></span></span>
+        <span class="pliegue" style="--i: 4"><span class="pliegue__arriba"></span><span class="pliegue__abajo"></span></span>
+        <span class="pliegue" style="--i: 5"><span class="pliegue__arriba"></span><span class="pliegue__abajo"></span></span>
+        <span class="pliegue" style="--i: 6"><span class="pliegue__arriba"></span><span class="pliegue__abajo"></span></span>
+        <span class="pliegue" style="--i: 7"><span class="pliegue__arriba"></span><span class="pliegue__abajo"></span></span>
+        <span class="pliegue" style="--i: 8"><span class="pliegue__arriba"></span><span class="pliegue__abajo"></span></span>
+        <span class="pliegue" style="--i: 9"><span class="pliegue__arriba"></span><span class="pliegue__abajo"></span></span>
+        <span class="pliegue" style="--i: 10"><span class="pliegue__arriba"></span><span class="pliegue__abajo"></span></span>
+        <span class="soga"><span class="soga__cuerda"></span></span>
+        <span class="pliegue pliegue--borde" style="--i: 11"><span class="pliegue__arriba"></span><span class="pliegue__abajo"></span></span>
+    </div>
+    <div class="telon-principal telon-principal--der" aria-hidden="true">
+        <span class="pliegue" style="--i: 0"><span class="pliegue__arriba"></span><span class="pliegue__abajo"></span></span>
+        <span class="pliegue" style="--i: 1"><span class="pliegue__arriba"></span><span class="pliegue__abajo"></span></span>
+        <span class="pliegue" style="--i: 2"><span class="pliegue__arriba"></span><span class="pliegue__abajo"></span></span>
+        <span class="pliegue" style="--i: 3"><span class="pliegue__arriba"></span><span class="pliegue__abajo"></span></span>
+        <span class="pliegue" style="--i: 4"><span class="pliegue__arriba"></span><span class="pliegue__abajo"></span></span>
+        <span class="pliegue" style="--i: 5"><span class="pliegue__arriba"></span><span class="pliegue__abajo"></span></span>
+        <span class="pliegue" style="--i: 6"><span class="pliegue__arriba"></span><span class="pliegue__abajo"></span></span>
+        <span class="pliegue" style="--i: 7"><span class="pliegue__arriba"></span><span class="pliegue__abajo"></span></span>
+        <span class="pliegue" style="--i: 8"><span class="pliegue__arriba"></span><span class="pliegue__abajo"></span></span>
+        <span class="pliegue" style="--i: 9"><span class="pliegue__arriba"></span><span class="pliegue__abajo"></span></span>
+        <span class="pliegue" style="--i: 10"><span class="pliegue__arriba"></span><span class="pliegue__abajo"></span></span>
+        <span class="soga"><span class="soga__cuerda"></span></span>
+        <span class="pliegue pliegue--borde" style="--i: 11"><span class="pliegue__arriba"></span><span class="pliegue__abajo"></span></span>
+    </div>
+
+    <div class="contenedor hero__contenido">
+        <h1 class="hero__titulo" id="hero-titulo">
+            <span class="hero__script oro">{txtinicioHeroTitulo1}</span>
+            <span class="hero__caps">{txtinicioHeroTitulo2}</span>
+        </h1>
+        <p class="hero__bajada">{txtinicioHeroBajada}</p>
+        <div class="hero__acciones">
+            <a class="boton boton--oro boton--grande" href="{comprarAhoraCTA}">{txtnavComprar}</a>
+            <a class="enlace-flecha" href="{urlPrecios}">{txtinicioHeroVerPrecios}<svg width="22" height="12" viewBox="0 0 22 12" aria-hidden="true"><path d="M0 6h20M15 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.4" /></svg></a>
+        </div>
+    </div>
+</section>
+
+<section class="seccion incluye" aria-labelledby="incluye-titulo">
+    <div class="contenedor">
+        <div class="encabezado">
+            <h2 class="titulo-seccion oro" id="incluye-titulo">{txtinicioIncluyeTitulo}</h2>
+            <svg class="cresta" aria-hidden="true"><use href="#cresta" /></svg>
+        </div>
+        <ul class="incluye__lista">
+            <li class="incluye__item" data-revelar>
+                <svg class="medalla" viewBox="0 0 88 88" aria-hidden="true">
+                    <use href="#medalla-marco" />
+                    <g class="medalla__icono" transform="translate(26 26)">
+                        <path d="M4 26a14 14 0 0 1 28 0z" />
+                        <path d="M1 30h34" />
+                        <circle cx="18" cy="9.5" r="2.2" />
+                        <path d="M10 19.5a9 9 0 0 1 5-4.5" />
+                    </g>
+                </svg>
+                <h3 class="incluye__titulo">{txtinicioIncluye1Titulo}</h3>
+                <p>{txtinicioIncluye1Texto}</p>
+            </li>
+            <li class="incluye__item" data-revelar>
+                <svg class="medalla" viewBox="0 0 88 88" aria-hidden="true">
+                    <use href="#medalla-marco" />
+                    <g class="medalla__icono" transform="translate(26 26)">
+                        <path d="M3 6h13c0 8-2.5 12-6.5 12S3 14 3 6z" />
+                        <path d="M9.5 18v10M5 29h9" />
+                        <path d="M3.5 10h12" />
+                        <path d="M25 3h5v6l3 4v20H22V13l3-4z" />
+                        <path d="M22 19h11" />
+                    </g>
+                </svg>
+                <h3 class="incluye__titulo">{txtinicioIncluye2Titulo}</h3>
+                <p>{txtinicioIncluye2Texto}</p>
+            </li>
+            <li class="incluye__item" data-revelar>
+                <svg class="medalla" viewBox="0 0 88 88" aria-hidden="true">
+                    <use href="#medalla-marco" />
+                    <g class="medalla__icono" transform="translate(26 26)">
+                        <rect x="1" y="8" width="7" height="20" rx="1" />
+                        <rect x="28" y="8" width="7" height="20" rx="1" />
+                        <path d="M8 9l3.33 18 3.33-18 3.34 18 3.33-18 3.34 18L28 9" />
+                        <path d="M8 9h20M8 27h20" />
+                        <circle class="relleno-oro" cx="4.5" cy="14" r=".9" />
+                        <circle class="relleno-oro" cx="4.5" cy="19" r=".9" />
+                        <circle class="relleno-oro" cx="31.5" cy="14" r=".9" />
+                        <circle class="relleno-oro" cx="31.5" cy="19" r=".9" />
+                    </g>
+                </svg>
+                <h3 class="incluye__titulo">{txtinicioIncluye3Titulo}</h3>
+                <p>{txtinicioIncluye3Texto}</p>
+            </li>
+            <li class="incluye__item" data-revelar>
+                <svg class="medalla" viewBox="0 0 88 88" aria-hidden="true">
+                    <use href="#medalla-marco" />
+                    <g class="medalla__icono" transform="translate(26 26)">
+                        <path d="M2 26V12q0-4 4-4h20l8 8v10z" />
+                        <path d="M6 12h8v5H6zM17 12h7l4.5 5H17z" />
+                        <path d="M2 21h32" />
+                        <circle class="relleno-fondo" cx="10" cy="27" r="3" />
+                        <circle class="relleno-fondo" cx="26" cy="27" r="3" />
+                    </g>
+                </svg>
+                <h3 class="incluye__titulo">{txtinicioIncluye4Titulo}</h3>
+                <p>{txtinicioIncluye4Texto}</p>
+            </li>
+        </ul>
+    </div>
+</section>
+
+<section class="seccion opciones" aria-labelledby="opciones-titulo">
+    <svg class="sol sol--izq" aria-hidden="true"><use href="#sol" /></svg>
+    <svg class="sol sol--der" aria-hidden="true"><use href="#sol" /></svg>
+    <div class="contenedor">
+        <div class="encabezado">
+            <h2 class="titulo-seccion oro" id="opciones-titulo">{txtinicioOpcionesTitulo}</h2>
+            <svg class="cresta" aria-hidden="true"><use href="#cresta" /></svg>
+        </div>
+        <ul class="opciones__lista">
+            <li class="opcion" data-revelar>
+                <div class="opcion__imagen arco">
+                    <img src="{srcDinicioCenaShow}" srcset="{srcsetDinicioCenaShow}" sizes="(min-width: 1024px) 820px, (min-width: 720px) 70vw, 110vw" width="800" height="600" alt="{txtinicioAltCenaShowNNL}" loading="lazy" decoding="async">
+                </div>
+                <div class="opcion__cuerpo">
+                    <h3 class="opcion__nombre oro">{txtinicioCenaShowNombre}</h3>
+                    <p class="opcion__precio"><span class="opcion__desde">{txtinicioCenaShowDesde}</span> <strong>{txtinicioCenaShowPrecio}</strong> <span class="opcion__persona">{txtinicioPorPersona}</span></p>
+                    <p class="opcion__texto">{txtinicioCenaShowTexto}</p>
+                    <p class="opcion__detalle">{txtinicioCenaShowDetalle}</p>
+                    <a class="boton boton--linea" href="{comprarAhoraCTA}">{txtinicioOpcionComprar}<span class="visualmente-oculto"> {txtinicioCenaShowNombre}</span></a>
+                </div>
+            </li>
+            <li class="opcion" data-revelar>
+                <div class="opcion__imagen arco">
+                    <img src="{srcDinicioSoloShow}" srcset="{srcsetDinicioSoloShow}" sizes="(min-width: 1024px) 820px, (min-width: 720px) 70vw, 110vw" width="800" height="600" alt="{txtinicioAltSoloShowNNL}" loading="lazy" decoding="async">
+                </div>
+                <div class="opcion__cuerpo">
+                    <h3 class="opcion__nombre oro">{txtinicioSoloShowNombre}</h3>
+                    <p class="opcion__precio"><span class="opcion__desde">{txtinicioSoloShowDesde}</span> <strong>{txtinicioSoloShowPrecio}</strong> <span class="opcion__persona">{txtinicioPorPersona}</span></p>
+                    <p class="opcion__texto">{txtinicioSoloShowTexto}</p>
+                    <a class="boton boton--linea" href="{comprarAhoraCTA}">{txtinicioOpcionComprar}<span class="visualmente-oculto"> {txtinicioSoloShowNombre}</span></a>
+                </div>
+            </li>
+            <li class="opcion" data-revelar>
+                <div class="opcion__imagen arco">
+                    <img class="foco-arriba" src="{srcDinicioClase}" srcset="{srcsetDinicioClase}" sizes="(min-width: 1024px) 820px, (min-width: 720px) 70vw, 110vw" width="800" height="600" alt="{txtinicioAltClaseNNL}" loading="lazy" decoding="async">
+                </div>
+                <div class="opcion__cuerpo">
+                    <h3 class="opcion__nombre oro">{txtinicioClaseNombre}</h3>
+                    <p class="opcion__precio"><span class="opcion__desde">{txtinicioClaseDesde}</span> <strong>{txtinicioClasePrecio}</strong> <span class="opcion__persona">{txtinicioPorPersona}</span></p>
+                    <p class="opcion__texto">{txtinicioClaseTexto}</p>
+                    <a class="boton boton--linea" href="{comprarAhoraCTA}">{txtinicioOpcionComprar}<span class="visualmente-oculto"> {txtinicioClaseNombre}</span></a>
+                </div>
+            </li>
+        </ul>
+        <p class="opciones__todas">
+            <a class="enlace-flecha" href="{urlPrecios}">{txtinicioOpcionesTodas}<svg width="22" height="12" viewBox="0 0 22 12" aria-hidden="true"><path d="M0 6h20M15 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.4" /></svg></a>
+        </p>
+    </div>
+</section>
+
+<div class="divisor-deco" aria-hidden="true" data-revelar>
+    <span class="divisor-deco__linea"></span>
+    <svg class="divisor-deco__placa" viewBox="0 0 240 48">
+        <path d="M2 24l4-4 4 4-4 4zM230 24l4-4 4 4-4 4z" fill="#C9A45C" />
+        <path d="M10 24h16v-8h14V9h160v7h14v8h16M26 24v8h14v7h160v-7h14v-8" fill="none" stroke="#C9A45C" stroke-width="1" />
+        <path d="M45 13.5h150v21H45z" fill="none" stroke="#C9A45C" stroke-opacity=".5" stroke-width="1" />
+        <path d="M58 24h44M138 24h44" stroke="#C9A45C" stroke-opacity=".7" stroke-width="1" />
+        <path d="M58 21.5l2.5 2.5-2.5 2.5-2.5-2.5zM182 21.5l2.5 2.5-2.5 2.5-2.5-2.5z" fill="#C9A45C" />
+        <path d="M109 17.5Q120 15.5 131 17.5L126.5 30.5h-13z" fill="none" stroke="#C9A45C" stroke-width="1.1" />
+        <path d="M116.5 19.5v8.5M120 19v9M123.5 19.5v8.5" stroke="#C9A45C" stroke-width="1.1" />
+    </svg>
+    <span class="divisor-deco__linea"></span>
+</div>
+
+<section class="seccion resenas" aria-labelledby="resenas-titulo">
+    <div class="contenedor">
+        <div class="encabezado">
+            <h2 class="titulo-seccion oro" id="resenas-titulo">{txtinicioResenasTitulo}</h2>
+            <svg class="cresta" aria-hidden="true"><use href="#cresta" /></svg>
+        </div>
+        <div class="resenas__datos" data-revelar>
+            <p class="espectadores">
+                <span class="espectadores__previo">{txtinicioEspectadores1}</span>
+                <strong class="espectadores__numero oro">{txtinicioEspectadores2}</strong>
+                <span class="espectadores__posterior">{txtinicioEspectadores3}</span>
+            </p>
+            <ul class="calificaciones">
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.7 7-6.3-3.9-6.3 3.9 1.7-7L2 9.5l7.1-.6z" /></svg><strong>{txtinicioGoogleNota}</strong><span>{txtinicioGoogleOpiniones}</span></li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.7 7-6.3-3.9-6.3 3.9 1.7-7L2 9.5l7.1-.6z" /></svg><strong>{txtinicioTripNota}</strong><span>{txtinicioTripOpiniones}</span></li>
+            </ul>
+        </div>
+        {{/bloqueResenas}}
+        <ul class="resenas__lista">
+            {{/bloqueResena}}
+            <li class="resena {pendiente26}" data-revelar>
+                <svg class="resena__sello" viewBox="0 0 88 88" aria-hidden="true">
+                    <use href="#medalla-marco" />
+                    <path d="M30 56V45c0-8 4.5-12.5 11.5-13.5l1 3.6c-4.5 1-6.5 3.6-6.5 7.4h5.4V56zM48 56V45c0-8 4.5-12.5 11.5-13.5l1 3.6c-4.5 1-6.5 3.6-6.5 7.4h5.4V56z" fill="#D7BB80" />
+                </svg>
+                <figure class="resena__marco">
+                    <blockquote><p>{txtinicioResena{numero}Texto}</p></blockquote>
+                    <figcaption>
+                        <span class="resena__nombre">{txtinicioResena{numero}Nombre}</span>
+                        <span class="resena__pais">{txtinicioResena{numero}Pais}</span>
+                    </figcaption>
+                </figure>
+            </li>
+            {{/bloqueResena}}
+        </ul>
+        {{/bloqueResenas}}
+        {{/bloqueReconocimiento}}
+        <p class="reconocimiento {reconocimientoPendiente26}">{txtinicioReconocimiento}</p>
+        {{/bloqueReconocimiento}}
+    </div>
+</section>
+
+<section class="historia" aria-labelledby="historia-titulo">
+    <div class="historia__fondo" data-carrusel>
+        {{/bloqueHistoriaFoto}}
+        <picture class="historia__foto {claseFoto26}" {ariaFoto26}>
+            <source media="(max-width: 767px)" {atributoSrcset26}="{srcsetM26}" sizes="150vh">
+            <img {atributoSrc26}="{srcD26}" {atributoSrcset26}="{srcsetD26}" sizes="100vw" width="1920" height="1080" alt="{txtinicioAltHistoria{clave26}NNL}" loading="lazy" decoding="async">
+        </picture>
+        {{/bloqueHistoriaFoto}}
+    </div>
+    <div class="historia__velo" aria-hidden="true"></div>
+    <div class="contenedor historia__contenido" data-revelar>
+        <h2 class="titulo-seccion oro" id="historia-titulo">{txtinicioHistoriaTitulo}</h2>
+        <svg class="cresta" aria-hidden="true"><use href="#cresta" /></svg>
+        <p>{txtinicioHistoriaTexto}</p>
+        <a class="boton boton--linea" href="{urlShow}">{txtinicioHistoriaBoton}</a>
+    </div>
+</section>
+
+<section class="seccion cocina" aria-labelledby="cocina-titulo">
+    <div class="contenedor cocina__grilla">
+        <div class="cocina__imagen arco" data-revelar>
+            <img src="{srcDinicioCocina}" srcset="{srcsetDinicioCocina}" sizes="(min-width: 1024px) 980px, (min-width: 720px) 86vw, 115vw" width="960" height="640" alt="{txtinicioAltCocinaNNL}" loading="lazy" decoding="async">
+        </div>
+        <div class="cocina__texto" data-revelar>
+            <h2 class="cocina__titulo" id="cocina-titulo"><span class="cocina__caps">{txtinicioCocinaTitulo1}</span> <span class="cocina__script oro">{txtinicioCocinaTitulo2}</span></h2>
+            <p>{txtinicioCocinaTexto}</p>
+            <a class="boton boton--linea" href="{urlGastronomia}">{txtinicioCocinaBoton}</a>
+        </div>
+    </div>
+</section>
+
+<section class="cierre" aria-labelledby="cierre-titulo">
+    <picture class="cierre__fondo" aria-hidden="true">
+        <source media="(max-width: 767px)" srcset="{srcsetMinicioCierre}" sizes="100vw">
+        <img src="{srcDinicioCierre}" srcset="{srcsetDinicioCierre}" sizes="100vw" width="1600" height="900" alt="" loading="lazy" decoding="async">
+    </picture>
+    <div class="cierre__velo" aria-hidden="true"></div>
+    <div class="telon telon--izq telon--quieto" aria-hidden="true"></div>
+    <div class="telon telon--der telon--quieto" aria-hidden="true"></div>
+    <div class="contenedor cierre__contenido" data-revelar>
+        <h2 class="titulo-seccion oro" id="cierre-titulo">{txtinicioCierreTitulo}</h2>
+        <p class="cierre__texto">{txtinicioCierreTexto}</p>
+        <div class="cierre__acciones">
+            <a class="boton boton--oro boton--grande" href="{comprarAhoraCTA}">{txtnavComprar}</a>
+            <a class="boton boton--linea boton--grande" href="{txtlinkWhatsappNNL}" target="_blank" rel="noopener" data-abrir-tanguito>{txtinicioCierreConsultar}</a>
+        </div>
+        <div class="cierre__marca">
+            <img src="{raiz}assets/tango26/img/logo-tango-porteno-800.webp" width="800" height="167" alt="Tango Porteño" loading="lazy" decoding="async">
+            <p class="cierre__slogan">{txtinicioSlogan}</p>
+        </div>
+    </div>
+</section>

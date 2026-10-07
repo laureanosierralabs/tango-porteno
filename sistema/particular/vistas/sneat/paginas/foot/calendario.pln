@@ -1,0 +1,13 @@
+<!-- endbuild -->
+
+<!-- Vendors JS -->
+<script src="{raiz}assets/sneat/vendor/libs/formvalidation/dist/js/FormValidation.min.js"></script>
+<script src="{raiz}assets/sneat/vendor/libs/formvalidation/dist/js/Bootstrap5.min.js"></script>
+<script src="{raiz}assets/sneat/vendor/libs/formvalidation/dist/js/AutoFocus.min.js"></script>
+<script src="{raiz}assets/sneat/vendor/libs/select2/select2.js"></script>
+<script src="{raiz}assets/sneat/vendor/libs/flatpickr/flatpickr.js"></script>
+<script src="{raiz}assets/sneat/vendor/libs/moment/moment.js"></script>
+<script src="{raiz}assets/sneat/vendor/libs/fullcalendar/fullcalendar.js"></script>
+<!-- Page JS -->
+<script src="{raiz}assets/sneat/js/app-calendar-events.js"></script>
+<script src="{raiz}assets/sneat/js/app-calendar.js"></script>

@@ -1,0 +1,282 @@
+{{/bloqueLineas}}
+<div class="row {claseLinea}">
+	{{/bloqueCampos}}
+	<div class="{anchoBS4}" data-tipo="{tipo}">
+		<div class="mb-3">
+			{{/bloqueId}} <input type="hidden" name="id" value="{valor}" /> {{/bloqueId}} {{/bloqueOculto}} <input type="hidden" name="{nombre}"
+				value="{valor}" /> {{/bloqueOculto}} {{/bloqueEditar}} <label>{mostrar} <span class=" small text-secondary d-block">{hint}</span>
+			</label>
+			<br />
+			<a href="{raizPanel}{cruzada}/editar/{hijopublico}" class="btn btn-sm btn-primary btn-block">
+				<i class="fa fa-edit"></i> {mostrar}
+			</a>
+			{{/bloqueEditar}} {{/bloqueLink}} <label>{mostrar} <span class=" small text-secondary d-block">{hint}</span>
+			</label>
+			<br />
+			<a href="{link}" target="_blank">{link}</a>
+			{{/bloqueLink}} {{/bloqueColor}} <label>{mostrar} <span class=" small text-secondary d-block">{hint}</span>
+			</label> <input class="form-control" type="text" placeholder="{placeholder}" name="{nombre}" value="{valor}" data-colorpicker>
+			{{/bloqueColor}}{{/bloqueTexto}} <label>{mostrar} <span class=" small text-secondary d-block">{hint}</span>
+			</label> <input class="form-control" type="text" placeholder="{placeholder}" name="{nombre}" value="{valor}" data-mascara="{mascara}">
+			{{/bloqueTexto}}{{/bloqueTextoMostrar}} <label>{mostrar} <span class=" small text-secondary d-block">{hint}</span>
+			</label> <input class="form-control" type="text" placeholder="{mostrar}" name="{nombre}" value="{valor}" readonly="readonly">
+			{{/bloqueTextoMostrar}} {{/bloqueContrasenia}} <label>{mostrar} <span class=" small text-secondary d-block">{hint}</span>
+			</label> <input class="form-control" type="password" placeholder="{mostrar}" name="{nombre}" value="{valor}"> {{/bloqueContrasenia}}
+			{{/bloqueMostrar}} <label>{mostrar} <span class=" small text-secondary d-block">{hint}</span>
+			</label> <input class="form-control" type="text" name="{nombre}" readonly="readonly" value="{valor}"> {{/bloqueMostrar}} {{/bloquePassword}}
+			<label>{mostrar}
+				<span class=" small text-secondary d-block">{hint}</span>
+			</label> <input class="form-control" type="password" placeholder="{mostrar}" name="{nombre}" value="{valor}"> {{/bloquePassword}}
+			{{/bloqueBinario}} <label class="d-block">&nbsp;</label>
+			<div class="custom-control custom-checkbox  custom-control-inline">
+				<input type="checkbox" class="custom-control-input" {chequeado} id="customCheck{nombre}" name="{nombre}" value="1"> <label
+					class="custom-control-label" for="customCheck{nombre}">{mostrar} <span class=" small text-secondary d-block">{hint}</span></label>
+			</div>
+			{{/bloqueBinario}} {{/bloqueTextoSimple}} <label>{mostrar} <span class=" small text-secondary d-block">{hint}</span></label>
+			<textarea class="form-control textarea-autosize" style="min-height: 0px; resize: none;" placeholder="{mostrar}" name="{nombre}"
+				data-tipo="simple">{valor}</textarea>
+			{{/bloqueTextoSimple}} {{/bloqueHashtags}} <label>{mostrar} <span class=" small text-secondary d-block">{hint}</span>
+			</label> <input class="form-control" type="text" name="{nombre}" value="{valor}" data-tipo="hashtags">
+			{{/bloqueHashtags}}{{/bloqueTextoLargoMostrar}} <label>{mostrar} <small>{hint}</small></label>
+			<textarea class="form-control textarea-autosize" placeholder="{mostrar}" readonly="readonly">{valor}</textarea>
+			{{/bloqueTextoLargoMostrar}} {{/bloqueTextoLargo}} <label>{mostrar} <small>{hint}</small></label>
+			<textarea class="form-control textarea-autosize" placeholder="{mostrar}" name="{nombre}" form-rows="3">{valor}</textarea>
+			{{/bloqueTextoLargo}} {{/bloqueTextoEnriquecido}}
+			<label>{mostrar} <span style="font-size: smaller; color: gray; font-weight: normal">{hint}</span>
+			</label>
+			<div id="articulo-quill-{nombre}" data-bd="quill" data-bd-popular="{nombre}"></div>
+			<input type="hidden" name="{nombre}" id="articulo-input-{nombre}" />
+			{{/bloqueTextoEnriquecido}} {{/bloqueFechayhorapicker}} <label>{mostrar} <span class=" small text-secondary d-block">{hint}</span>
+			</label>
+			<div class="jqui datepicker" style="font-size: 65%;"></div>
+			<input type="hidden" placeholder="{mostrar}" name="{nombre}" value="{valor}"> {{/bloqueFechayhorapicker}} {{/bloqueFechayhora}} <label>{mostrar}
+				<span class=" small text-secondary d-block">{hint}</span>
+			</label> <input class="form-control" type="text" placeholder="{mostrar}" name="{nombre}" value="{valor}" data-mascara="fechayhora">
+			{{/bloqueFechayhora}} {{/bloqueFecha}} <label>{mostrar} <small>dd/mm/yyyy ó yyyy-mm-dd {hint}</small></label> <input class="form-control"
+				type="text" placeholder="{mostrar}" name="{nombre}" value="{valor}" data-mascara="fecha"> {{/bloqueFecha}} {{/bloqueHora}} <label>{mostrar}
+				<span class=" small text-secondary d-block">{hint}</span>
+			</label> <input class="form-control" type="text" placeholder="{mostrar}" name="{nombre}" value="{valor}" data-mascara="hora"> {{/bloqueHora}}
+			{{/bloqueFechaRangoPicker}} <label>{mostrar} <span class="text-gray-500 small text-secondary d-block">{hint}</span>
+			</label>
+			<div id="rangoFechas">
+				<div class="row justify-content-center">
+					<div class="col-sm-auto">
+						<input name="desde" type="hidden" />
+						<div data-name="desde"></div>
+					</div>
+					<div class="col-sm-auto">
+						<input name="hasta" type="hidden" />
+						<div data-name="hasta"></div>
+					</div>
+				</div>
+				<div class="dpCapa"></div>
+			</div>
+			<!-- 			<div class="input-group d-none" id="rangoFechas"> -->
+			<!-- 				<input type="text" class="form-control" name="desde" /> -->
+			<!-- 				<div class="input-group-prepend input-group-append"> -->
+			<!-- 					<span class="input-group-text">a</span> -->
+			<!-- 				</div> -->
+			<!-- 				<input type="text" class="form-control" name="hasta" /> -->
+			<!-- 			</div> -->
+			{{/bloqueFechaRangoPicker}} {{/bloqueEmail}} <label>{mostrar} <span class=" small text-secondary d-block">{hint}</span>
+			</label> <input data-unico="{unico}" class="form-control" type="email" placeholder="test@mailbox.com" name="{nombre}" value="{valor}">
+			{{/bloqueEmail}} {{/bloqueImagen}} <label>{mostrar} <span class=" small text-secondary d-block">{hint}</span>
+			</label>
+			<div class="card text-center">
+				<img src="{raiz}mini/640x480/{valor}" data-etiqueta="../archivos/originales/" data-base="{raiz}" data-imagen="{nombre}" class="card-img-top">
+				<div class="card-body p-2">
+					<a href="#" class="btn btn-sm btn-primary" data-toggle="tooltip" data-placement="top" title="Elegir imagen">
+						<input type="file" name="files[]" data-tipo="imagen" data-campo="{nombre}"> <input name="{nombre}" value="{valor}" type="hidden" />
+						<span><i class="bx bx-upload"></i></span>
+					</a>
+					<a href="#" class="btn btn-sm btn-primary" data-adjunto-limpiar="{nombre}" data-toggle="tooltip" data-placement="top"
+						title="Eliminar imagen">
+						<span><i class="bx bx-trash"></i></span>
+					</a>
+					<!-- <a class="btn btn-sm btn-primary" href="#" data-camara="{nombre}">
+						<span><i class="fas fa-camera"></i></span>
+					</a> -->
+					<div class="bdError"></div>
+					<!-- 					<a class="btn btn-sm btn-primary" data-cropper="{nombre}" data-cropper-alto="1024" data-toggle="tooltip" -->
+					<!-- 						data-placement="top" title="Recortar imagen"> -->
+					<!-- 						<span><i class="fas fa-crop"></i></span> -->
+					<!-- 					</a> -->
+				</div>
+			</div>
+			{{/bloqueImagen}} {{/bloqueImagenMultiple}}
+			<div class="card text-center">
+				<div class="card-header p-2">
+					<label class="my-0">{mostrar} <span class=" small text-secondary d-block">{hint}</span>
+					</label>
+					<a class="btn btn-sm btn-primary" data-toggle="tooltip" data-placement="top" title="Elegir imagen">
+						<input type="file" name="files[]" data-tipo="imagen" data-campo="{nombre}" data-multiple="1" data-preview="img"> <input name="{nombre}"
+							value="{valor}" type="hidden" /> <span><i class="fas fa-upload "></i></span>
+					</a>
+				</div>
+				<div class="card-body p-2">
+					<div class="form-row" data-imagenes>
+						<div class="d-none col-xl-1">
+							<div class="card bg-light">
+								<img src="{raiz}mini/320x160/{valor}" data-src="{raiz}mini/320x160/" class="card-img-top">
+								<div class="card-body p-1">
+									<input data-nombre="{nombre}[]" value="" type="hidden" />
+									<a href="#" class="btn btn-sm btn-danger btn-sm">
+										<i class="fa fa-times"></i>
+									</a>
+								</div>
+							</div>
+						</div>
+						{{/bloqueItems}}
+						<div class="col-xl-1">
+							<div class="card bg-light">
+								<img src="{raiz}mini/320x160/{imagen}" class="card-img-top">
+								<div class="card-body p-1">
+									<input name="{nombre}[]" value="{imagen}" type="hidden" />
+									<a href="#" class="btn btn-sm btn-danger btn-sm">
+										<i class="fa fa-times"></i>
+									</a>
+								</div>
+							</div>
+						</div>
+						{{/bloqueItems}}
+					</div>
+				</div>
+			</div>
+			{{/bloqueImagenMultiple}}{{/bloqueAdjunto}} <label>{mostrar} <span class=" small text-secondary d-block">{hint}</span></label>
+			<div class="card text-center">
+				<div class="card-body p-2">
+					<a data-raiz="{raiz}archivos/originales/" href="{raiz}archivos/originales/{valor}" target="_blank">Ver archivo</a>
+				</div>
+				<div class="card-footer">
+					<a class="btn btn-sm btn-primary" href="#">
+						<input type="file" name="files[]" data-tipo="adjunto" data-campo="{nombre}" data-raiz="{raiz}archivos/originales/"> <input
+							name="{nombre}" value="{valor}" type="hidden" /> <span><i class="fas fa-upload"></i></span>
+					</a>
+					<a href="#" class="btn btn-sm btn-primary" data-adjunto-limpiar="{nombre}" data-toggle="tooltip" data-placement="top"
+						title="Eliminar adjunto">
+						<span><i class="fas fa-trash"></i></span>
+					</a>
+					<div class="bdError"></div>
+				</div>
+			</div>
+			{{/bloqueAdjunto}} {{/bloqueNumero}} <label>{mostrar} <span class=" small text-secondary d-block">{hint}</span></label> <input class="form-control"
+				type="text" placeholder="{mostrar}" name="{nombre}" value="{valor}" data-mascara="numero"> {{/bloqueNumero}} {{/bloqueSelect}}
+			<div class="dato">
+				<label>{mostrar} <span class=" small text-secondary d-block">{hint}</span>
+				</label> <select class="form-control" name="{nombre}" {{/bloqueSelect2}} data-sugerir {{/bloqueSelect2}}> {{/bloqueOpciones}}
+					<option value="{valor}" {selecto} data-{modificador}="{valorModificador}">{etiqueta}</option> {{/bloqueOpciones}}
+				</select>
+			</div>
+			{{/bloqueSelect}}{{/bloqueRadios}}
+			<div class="dato">
+				<div class="form-row align-items-center">
+					<div class="col-md-12 {anchoBS4_hijo}">
+						<label class="">{mostrar}</label>
+					</div>
+					<div class="col-md-12 {anchoBS4_hijo}">
+						{{/bloqueOpciones}}
+						<div class="custom-control custom-checkbox  custom-control-inline">
+							<input type="radio" class="custom-control-input" {selecto} id="customCheck{nombre}{valor}" name="{nombre}" value="{valor}"> <label
+								class="custom-control-label" for="customCheck{nombre}{valor}">{etiqueta}</label>
+						</div>
+						{{/bloqueOpciones}}
+					</div>
+				</div>
+			</div>
+			{{/bloqueRadios}} {{/bloqueTags}} <label>{mostrar} <span class=" small text-secondary d-block">{hint}</span></label>
+			<div class="form-row">
+				<div class="col-sm-10">
+					<select class="form-control" name="{nombre}[]" data-tags multiple="multiple"> {{/bloqueOpciones}}
+						<option value="{valor}" {selecto} data-{modificador}="{valorModificador}">{etiqueta}</option> {{/bloqueOpciones}}
+					</select>
+				</div>
+				<div class="col-sm-2">
+					<a class="btn btn-sm btn-primary btn-xs" data-tag="agregar" data-toggle="modal" data-target="#modalTags">
+						<i class="fa fa-plus"></i>
+					</a>
+				</div>
+			</div>
+			{{/bloqueTags}} {{/bloqueAdjuntos}}
+			<div class="dato">
+				<p class="ficha-titulo">{mostrar}</p>
+				<ul class="agregados">
+					{{/bloqueItems}}
+					<li><a href="#">
+							<i class="fa fa-times"></i>
+						</a>&nbsp;<a target="_blank" href="/original-{nombreArchivo}">{original}</a> <input name="{nombre}[]" value="{aid}" type="hidden" />
+					</li>
+					{{/bloqueItems}}
+				</ul>
+				<a class="boton">
+					Elegir archivo <input type="file" name="files[]" data-tipo="todos" data-campo="{nombre}[]" data-multiple="1" /> <input
+						data-nombre="{nombre}[]" value="{valor}" type="hidden" />
+				</a>
+			</div>
+			{{/bloqueAdjuntos}} {{/bloqueMultiple}}
+			<div class="dato">
+				<label>{mostrar}</label> <select class="form-control" name="{nombre}[]" multiple="multiple" {{/bloqueSelect2}} data-sugerir {{/bloqueSelect2}}>
+					{{/bloqueOpciones}}
+					<option value="{valor}" {selecto} data-{modificador}="{valorModificador}">{etiqueta}</option> {{/bloqueOpciones}}
+				</select>
+			</div>
+			{{/bloqueMultiple}}
+			{{/bloqueCheckjson}}
+			<div class="dato">
+				<p class="ficha-titulo">{mostrar}</p>
+				{{/bloqueOpciones}}
+				<div class="custom-control custom-checkbox  custom-control-inline">
+					<input type="checkbox" class="custom-control-input" {selecto} id="customCheck{nombre}{valor}" name="{nombre}[]" value="{valor}"> <label
+						class="custom-control-label" for="customCheck{nombre}{valor}">{etiqueta}</label>
+				</div>
+				{{/bloqueOpciones}}
+			</div>
+			{{/bloqueCheckjson}}
+			{{/bloqueCheckboxes}}
+			<div class="dato">
+				<p class="ficha-titulo">{mostrar}</p>
+				{{/bloqueOpciones}}
+				<div class="custom-control custom-checkbox  custom-control-inline">
+					<input type="checkbox" class="custom-control-input" {selecto} id="customCheck{nombre}{valor}" name="{nombre}[]" value="{valor}"> <label
+						class="custom-control-label" for="customCheck{nombre}{valor}">{etiqueta}</label>
+				</div>
+				{{/bloqueOpciones}}
+			</div>
+			{{/bloqueCheckboxes}} {{/bloqueTextoResultados}} <label>{mostrar} <span class=" small text-secondary d-block">{hint}</span>
+			</label> <input class="form-control" type="text" name="{nombre}" value="{valor}"> {{/bloqueTextoResultados}} {{/bloqueSeparador}}
+			<h3 class="text-primary">{nombre}</h3>
+			{{/bloqueSeparador}} {{/bloqueSubform}}
+			<div class="dato">
+				<label> {mostrar} <span class=" small text-secondary d-block">{hint}</span>
+				</label>
+				<div class="subforms border bg-dark rounded border-dark p-2">
+					{{/bloqueSubuforms}}
+					<div class="form-row my-2 no-gutters subform">
+						<div class="col">
+							<div class="border bg-light rounded  p-2">
+								<div class="form-row align-items-center">
+									<div class="col-sm-12">{contenidoSubform}</div>
+								</div>
+								<a class="a a-primary" href="#" data-subform="quitar">
+									<i class="fa fa-times fa-2x"></i>
+								</a>
+							</div>
+						</div>
+					</div>
+					{{/bloqueSubuforms}}
+					<div class="form-row">
+						<div class="col-12">
+							<a class="btn btn-sm btn-primary" href="#" data-subform="agregar">
+								<i class="fa fa-plus fa-lg"></i>
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+			{{/bloqueSubform}} {{/bloqueBoton}}
+			<a href="#" id="{idBoton}" class="btn btn-sm btn-primary btn-block">{texto}</a>
+			{{/bloqueBoton}}
+		</div>
+	</div>
+	{{/bloqueCampos}}
+</div>
+{{/bloqueLineas}}

@@ -1,0 +1,5 @@
+<p class="text-light  text-center fw-bold h4 mb-4">Producto</p>
+<select name="producto" class="form-control my-4" placeholder="Seleccionar producto">
+    <option>Almuerzo 13.00</option>
+    <option>Cena 23.00</option>
+</select>

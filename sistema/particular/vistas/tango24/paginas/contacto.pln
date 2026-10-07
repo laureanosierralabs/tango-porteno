@@ -1,0 +1,58 @@
+<div id="internaContacto" class="py-3">
+    <div class="text-center px-2 py-3">
+        <div class=" d-flex">
+            <h1 class="fs-0 tp-titulo-interno tp-ab-h1 mx-auto">
+                {txtcontactoTitulo}
+            </h1>
+        </div>
+    </div>
+    <img alt="imagen {nombre}" src="{raiz}{imgMcontactoHero}?tipo=heroM" class="d-block d-lg-none w-100 mb-3" />
+    <img alt="imagen {nombre}" src="{raiz}{imgDcontactoHero}?tipo=heroD" class="d-none d-lg-block w-100 mb-3" />
+    <div class="text-center  px-2 py-3">
+        <h2 class="text-light  tp-m-h3">{txtcontactoDudas}<br />
+            <span class="text-light fw-bold">{txtcontactoContactanos}
+        </h2>
+    </div>
+    <div class="text-center container py-3">
+        <div class="row row-cols-1 justify-content-center align-items-center">
+            <div class="col">
+                <div class="d-flex mb-3 justify-content-center align-items-center">
+                    <div>
+                        <img alt="icono telefono" src="{raiz}assets/img/icono_telefono.png" class="img-fluid" />
+                    </div>
+                    <p class="mb-0 text-light ms-3 fw-bold  tp-m-h3"><a href="tel:{txtpieTelefono}">{txtpieTelefono}</a></p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="d-flex mb-3 justify-content-center align-items-center">
+                    <div>
+                        <img alt="icono mail" src="{raiz}assets/img/icono_mail.png" class="img-fluid" />
+                    </div>
+                    <p class="mb-0 text-light ms-3 fw-bold  tp-m-h3"><a href="mailto:{txtpieEmail}">{txtpieEmail}</a></p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="d-flex mb-3 justify-content-center align-items-center">
+                    <div>
+                        <img alt="icono whatsapp" src="{raiz}assets/img/icono_whatsapp.png" class="img-fluid" />
+                    </div>
+                    <p class="mb-0 text-light ms-3 fw-bold  tp-m-h3"><a href="https://wa.me/5491156068922" target="_blank">+54 9 11 5606-8922</a></p>
+                </div>
+            </div>
+            <div class="col">
+                <p class="d-flex justify-content-center align-items-center" style="gap: 10px"><a href="{txtlinkFacebook}" target="_blank"><img alt="icono facebook" src="{raiz}assets/img/icono_facebook.png"
+                            class="img-fluid" /></a>
+                    <a href="{txtlinkInstagram}" target="_blank"><img alt="icono instagram" src="{raiz}assets/img/icono_ig.png"
+                            class="img-fluid" /></a>
+                    <a href="{txtlinkLinkedIn}" target="_blank"><img alt="icono linkedin" src="{raiz}assets/img/icono_in.png"
+                            class="img-fluid" /></a>
+                    <a href="https://www.tiktok.com/@tangoporteno" target="_blank"><img alt="icono tiktok" src="{raiz}assets/img/icono_tiktok.png"
+                            class="img-fluid" /></a>
+                </p>
+            </div>
+        </div>
+    </div>
+    <img alt="imagen miselanea contacto mobile" src="{raiz}assets/img/miselanea_contacto_mobile.png" class="d-lg-none w-100" />
+    <img alt="imagen miselanea contacto desktop" src="{raiz}assets/img/miselanea_contacto_desktop.png" class="d-none d-lg-block w-100" />
+    {mapa}
+</div>

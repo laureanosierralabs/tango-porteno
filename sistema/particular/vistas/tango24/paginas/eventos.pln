@@ -1,0 +1,153 @@
+<div id="internaEventos" class="py-3">
+    <div class="text-center px-2 py-3">
+        <div class=" d-flex">
+            <h1 class="fs-0 tp-titulo-interno tp-ab-h1 mx-auto">
+                {txteventosTitulo}
+            </h1>
+        </div>
+        <h2 class="text-light  text-center tp-m-h3">{txteventosIdeal}</h2>
+    </div>
+    <div id="sliderHeroEventos">
+        <div id="carousel" class="carousel slide">
+            <div class="carousel-inner">
+                {{/bloqueSliderHero}}
+                {{/bloqueImagenes}}
+                <div class="carousel-item {active}">
+                    <div class="d-block w-100">
+                        <img alt="imagen {nombre} {numero}" src="{raiz}{imgMeventosDestellos}?tipo=eventoM" class="d-block d-lg-none w-100 bg-variable"
+                            data-bg-sm="{raiz}{imgMeventosSlideHero{numero}}?tipo=eventoM" data-bg-lg="{raiz}{imgDeventosSlideHero{numero}}?tipo=eventoD">
+                        <img alt="imagen {nombre} {numero}" src="{raiz}{imgDeventosDestellos}?tipo=eventoD" class="d-none d-lg-block w-100 bg-variable"
+                            data-bg-sm="{raiz}{imgMeventosSlideHero{numero}}?tipo=eventoM" data-bg-lg="{raiz}{imgDeventosSlideHero{numero}}?tipo=eventoD">
+                        <div class="carousel-caption d-flex flex-column">
+                            <div class="mt-auto">
+                                <div class="row align-items-center justify-content-center gx-5">
+                                    <div class="col-auto">
+                                        <img alt="imagen mobile {nombre} {numero}" src="{raiz}{imgMeventosSlideHeroIcono{numero}}?tipo=w70"
+                                            class="d-inline-block d-lg-none img-fluid">
+                                        <img alt="imagen desktop {nombre} {numero}" src="{raiz}{imgDeventosSlideHeroIcono{numero}}?tipo=w70"
+                                            class="d-none d-lg-inline-block img-fluid">
+                                    </div>
+                                    <div class="col-auto text-start">
+                                        <h3 class=" fw-bold fst-italic mb-0 text-mostaza tp-m-h2">
+                                            {txteventosSlideHeroImprenta{numero}}
+                                        </h3>
+                                        <p class="text-light fs-0 mb-0 text-mostaza ff-ab tp-ab-h2">
+                                            {txteventosSlideHeroCursiva{numero}}</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                {{/bloqueImagenes}}
+                {{/bloqueSliderHero}}
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev">
+                <i class="fa-solid fa-chevron-left"></i>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next">
+                <i class="fa-solid fa-chevron-right"></i>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+    <div class="container my-5" id="eventosPastillas">
+        <p class="text-light  text-center fw-bold tp-m-h3">{txteventosContamos}</p>
+        <div class="row justify-content-center g-4 align-items-center">
+            {{/bloquePastillas}}
+            <div class="separadorE col-1">
+                <img alt="separador" src="{raiz}{imgDeventosSeparador}?tipo=webp" class="d-block img-fluid mx-auto" />
+            </div>
+            <div class="corteE w-100">
+                <img alt="corte" src="{raiz}{imgMeventosSeparador}?tipo=webp" class="d-block img-fluid mx-auto" />
+            </div>
+            <div class="pastillaE text-center col-12 col-lg-5">
+                <div class="d-flex h-100 flex-column">
+                    <h3 class=" tp-titulo mb-0 tp-ab-h3">{txteventosPastillaDorado{numero}}</h3>
+                    <h5 class=" text-light mb-1 fst-italic tp-m-h4">{txteventosPastillaBlancoA{numero}}</h5>
+                    <div class="d-flex mt-1 align-items-center">
+                        <div class="ms-auto me-2">
+                            <img alt="icono" src="{raiz}{imgMeventosPastillaIcono{numero}}?tipo=webp" class="d-block d-lg-none">
+                            <img alt="icono" src="{raiz}{imgDeventosPastillaIcono{numero}}?tipo=webp" class="d-none d-lg-block">
+                        </div>
+                        <div class="me-auto ms-1">
+                            <h5 class=" text-light fst-italic tp-m-h4">{txteventosPastillaBlancoB{numero}}</h5>
+                            <h5 class=" text-light fw-bold mb-0 tp-m-h4">{txteventosPastillaBlancoC{numero}}</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            {{/bloquePastillas}}
+        </div>
+    </div>
+    <div class="container my-5">
+        <div class="my-slider">
+            {{/bloqueSlidesInternaE1}}
+            <div>
+                <div class="imgTNS">
+                    <img alt="imagen mobile {nombre} {numero}" src="{raiz}{imgMeventosInternaSlide{numero}}?tipo=eventoMC"
+                        class="d-block d-lg-none w-100 imgBorde" />
+                    <img alt="imagen desktop {nombre} {numero}" src="{raiz}{imgDeventosInternaSlide{numero}}?tipo=eventoDC"
+                        class="d-none d-lg-block w-100 imgBorde" />
+                </div>
+            </div>
+            {{/bloqueSlidesInternaE1}}
+        </div>
+        <div class="navsTNS d-flex justify-content-center mt-2">
+            {{/bloqueSlidesInternaE2}}
+            <div class="navsTNSdot"></div>
+            {{/bloqueSlidesInternaE2}}
+        </div>
+        <div class="d-none"><i class="stop-button">stop-button</i></div>
+        <script>
+            function initSeccion() {
+                var slider = tns({
+                    container: '.my-slider',
+                    autoplay: true,
+                    controls: false,
+                    navContainer: '.navsTNS',
+                    autoplayButton: '.stop-button',
+                    items: 1,
+                    slideBy: 1,
+                    gutter: 10,
+                });
+                $('#formEventos').bitdix('formulario', {
+                    reset: true
+                });
+            }
+        </script>
+    </div>
+    <div class="bg-bordo py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <p class="text-light  text-center fw-bold tp-m-h3">{txteventosReserva}</p>
+                    <form id="formEventos" data-bd-url="{raizApi}contacto/consulta" data-callback="oldlPushForm">
+                        <div class="form-floating mb-3">
+                            <input type="text" name="nombre" class="form-control" id="floatingInputNombre" placeholder="{txteventosReservaNombre}">
+                            <label for="floatingInputNombre">* {txteventosReservaNombre}</label>
+                            <hr class="mt-gg" />
+                        </div>
+                        <div class="form-floating mb-3">
+                            <input type="email" class="form-control" id="floatingInputEmail" name="email" placeholder="{txteventosReservaEmail}">
+                            <label for="floatingInputEmail">* {txteventosReservaEmail}</label>
+                            <hr class="mt-gg" />
+                        </div>
+                        <div class="form-floating">
+                            <textarea class="form-control" name="mensaje" placeholder="{txteventosReservaMensaje}" id="floatingTextarea"></textarea>
+                            <label for="floatingTextarea">* {txteventosReservaMensaje}</label>
+                            <hr class="mt-gg" />
+                        </div>
+                        <div class="text-center">
+                            <button class="btn btn-warning btn-tg mt-2" type="submit">{txteventosReservaEnviar}</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="cargando">
+    <div class="container"><i class="fa fas fa-spinner fa-5x fa-spin sombra"></i></div>
+</div>

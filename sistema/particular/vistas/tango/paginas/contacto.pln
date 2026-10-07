@@ -1,0 +1,44 @@
+<div id="internaContacto" class="py-3">
+    <div class="text-center px-2 py-3">
+        <h3 class="fs-0 tp-titulo-interno">
+            {txtcontactoTitulo}
+        </h3>
+    </div>
+    <img src="{raiz}{imgMcontactoHero}" class="d-block d-lg-none w-100 mb-3" />
+    <img src="{raiz}{imgDcontactoHero}" class="d-none d-lg-block w-100 mb-3" />
+    <div class="text-center  px-2 py-3">
+        <p class="text-light fs-3">{txtcontactoDudas}<br />
+            <span class="text-light fw-bold">{txtcontactoContactanos}
+        </p>
+    </div>
+    <div class="text-center container py-3">
+        <div class="row row-cols-1 justify-content-center align-items-center">
+            <div class="col">
+                <div class="d-flex mb-3 justify-content-center align-items-center">
+                    <div>
+                        <img src="{raiz}assets/img/icono_telefono.png" class="img-fluid" />
+                    </div>
+                    <p class="mb-0 text-light ms-3 fw-bold fs-3">{txtpieTelefono}</p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="d-flex mb-3 justify-content-center align-items-center">
+                    <div>
+                        <img src="{raiz}assets/img/icono_mail.png" class="img-fluid" />
+                    </div>
+                    <p class="mb-0 text-light ms-3 fw-bold fs-3">{txtpieEmail}</p>
+                </div>
+            </div>
+            <div class="col">
+                <p class="fs-2"><a href="{txtlinkFacebook}" target="_blank"><img
+                            src="{raiz}assets/img/icono_facebook.png" class="img-fluid" /></a>
+                    <a href="{txtlinkInstagram}" target="_blank"><img src="{raiz}assets/img/icono_ig.png"
+                            class="img-fluid" /></a>
+                </p>
+            </div>
+        </div>
+    </div>
+    <img src="{raiz}assets/img/miselanea_contacto_mobile.png" class="d-lg-none w-100" />
+    <img src="{raiz}assets/img/miselanea_contacto_desktop.png" class="d-none d-lg-block w-100" />
+    {mapa}
+</div>

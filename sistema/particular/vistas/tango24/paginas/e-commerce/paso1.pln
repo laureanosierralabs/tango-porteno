@@ -1,0 +1,16 @@
+<input name="fecha" value="" type="hidden" />
+<div class="row">
+    <div class="col-12">
+        <div id="datepicker" class="w-100"></div>
+    </div>
+</div>
+<div class="row align-items-center justify-content-around my-4">
+    <div class="col-auto">
+        <p class="text-light  text-center h5 mb-0"><img alt="icon almuerzo show" class="pb-1" src="{raiz}assets/img/icon_almuerzo_show.png">
+            Almuerzo show</p>
+    </div>
+    <div class="col-auto">
+        <p class="text-light  text-center h5 mb-0"><img alt="icon cena show" class="pb-1" src="{raiz}assets/img/icon_cena_show.png"> Cena
+            show</p>
+    </div>
+</div>

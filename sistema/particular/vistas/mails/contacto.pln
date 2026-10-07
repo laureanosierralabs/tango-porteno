@@ -1,0 +1,12 @@
+<p>
+    <strong>Nombre:</strong><br />
+    {nombre}
+</p>
+<p>
+    <strong>Email:</strong><br />
+    {email}
+</p>
+<p>
+    <strong>Mensaje:</strong><br />
+    {mensaje}
+</p>

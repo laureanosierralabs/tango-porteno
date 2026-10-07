@@ -1,0 +1,39 @@
+<p class="text-light  text-center fw-bold h4 mb-4">Datos personales</p>
+<div class="row justify-content-center gy-3 text-center gx-1">
+    <div class="col-auto">
+        <h3 class="h6"><span class="badge badge-tp rounded-pill" data-bd-resumen="personas">2 adultos</span></h3>
+    </div>
+    <div class="col-auto">
+        <h3 class="h6"><span class="badge badge-tp rounded-pill" data-bd-resumen="fecha">12/06/2024</span></h3>
+    </div>
+    <div class="col-auto">
+        <h3 class="h6"><span class="badge badge-tp rounded-pill text-capitalize" data-bd-resumen="turno">Almuerzo</span>
+        </h3>
+    </div>
+</div>
+<div class="row justify-content-center gy-3 text-center gx-1 mt-2 mb-5">
+    <div class="col-12">
+        <div class="form-floating mb-1">
+            <input type="text" class="form-control" id="fi0" placeholder="Nombre y apellido" name="nombre">
+            <label for="fi0">Nombre y apellido</label>
+        </div>
+    </div>
+    <div class="col-12">
+        <div class="form-floating mb-1">
+            <input type="email" class="form-control" id="fi1" placeholder="E-mail" name="email">
+            <label for="fi1">E-mail</label>
+        </div>
+    </div>
+    <div class="col-12">
+        <div class="form-floating mb-1">
+            <input type="text" class="form-control" id="fi2" placeholder="Teléfono" name="telefono">
+            <label for="fi2">Teléfono</label>
+        </div>
+    </div>
+    <div class="col-12">
+        <div class="form-floating mb-1">
+            <input type="text" class="form-control" id="fi3" placeholder="País de residencia" name="pais">
+            <label for="fi3">País de residencia</label>
+        </div>
+    </div>
+</div>

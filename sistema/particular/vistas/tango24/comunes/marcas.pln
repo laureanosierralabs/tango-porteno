@@ -1,0 +1,20 @@
+
+<div id="marcasFooter">
+    <div class="text-center py-3">
+        <div class="px-3 d-flex">
+            <h3 class="tp-titulo mb-3 tp-ab-h3 mx-auto">
+                {txtpieEmpresas}
+            </h3>
+        </div>
+        <div id="marcas" class="px-5 py-2">
+            <div class="container-xxl px-0">
+                <div class="row row-cols-5 row-cols-lg-10 justify-content-center align-items-center">
+                    <div class="col"><img alt="marca 1" src="{raiz}assets/img/marca-1.png" class="img-fluid" /></div>
+                    <div class="col"><img alt="marca 2" src="{raiz}assets/img/marca-2.png" class="img-fluid" /></div>
+                    <div class="col"><img alt="marca 3" src="{raiz}assets/img/marca-3.png" class="img-fluid" /></div>
+                    <div class="col"><img alt="marca 4" src="{raiz}assets/img/marca-4.png" class="img-fluid" /></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

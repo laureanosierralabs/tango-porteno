@@ -1,0 +1,21 @@
+<div class="container-fluid bg-bordo">
+    <div class="row">
+        <div class="col">
+            <div class="container py-5">
+                <div class="row justify-content-start align-items-start">
+                    <div class="col-lg-4">
+                        <img src="{raiz}{imgMctaNS}" class="d-block d-lg-none w-100 mb-4 mb-lg-0" />
+                        <img src="{raiz}{imgDctaNS}" class="d-none d-lg-block w-100 mb-4 mb-lg-0" />
+                    </div>
+                    <div class="col-lg-8 text-start">
+                        <h5 class="fs-1 tp-titulo text-start">{txtctaNS}</h5>
+                        <p class="text-light my-2 my-lg-4">{txtctaNStexto}</p>
+                        <p class="mb-0">
+                            <a href="{raizPanel}nuestro-show" class="link-gg">&gt; {txtctaNSlink}</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

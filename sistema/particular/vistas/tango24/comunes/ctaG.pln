@@ -1,0 +1,22 @@
+<div class="container-fluid bg-bordo">
+    <div class="row">
+        <div class="col">
+            <div class="container py-5">
+                <div class="row justify-content-start align-items-start">
+                    <div class="col-lg-4">
+                        <img alt="call to action gastronomia mobile" src="{raiz}{imgMctaG}?tipo=ctaM" class="d-block d-lg-none w-100 mb-4 mb-lg-0" />
+                        <img alt="call to action gastronomia desktop" src="{raiz}{imgDctaG}?tipo=ctaD" class="d-none d-lg-block w-100 mb-4 mb-lg-0" />
+                    </div>
+                    <div class="col-lg-8 text-start">
+                        <h5 class=" tp-titulo text-start tp-ab-h2">{txtctaG}</h5>
+                        <p class="text-light my-2 my-lg-4 tp-m-h3">{txtctaGtexto}</p>
+                        <p class="mb-0">
+                            <a href="{txtconoceMenuLink}" target="_blank" class="link-gg tp-m-h3">&gt;
+                                {txtctaGlink}</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

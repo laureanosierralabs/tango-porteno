@@ -1,0 +1,41 @@
+<div id="internaPrensa" class="py-3">
+    <div class="container">
+        <div class="row justify-content-center align-items-center">
+            <div class="col-lg-7">
+                <div class="text-center px-2 py-3">
+                    <h3 class="fs-0 tp-titulo-interno">
+                        {txtprensaTitulo}
+                    </h3>
+                </div>
+            </div>
+            <div class="col-lg-5">
+                <div class="text-center  px-2 py-3">
+                    <p class="text-light fs-6">{txtprensaSubtitulo}
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <img src="{raiz}assets/img/miselanea_prensa_mobile.png" class="d-lg-none w-100" />
+    <img src="{raiz}assets/img/miselanea_prensa_desktop.png" class="d-none d-lg-block w-100" />
+    <div class="container my-5">
+        <div class="row row-cols-1 g-3 g-lg-5 row-cols-lg-2 justify-content-start align-items-center">
+            {{/bloquePrensa}}
+            <div class="col">
+                <div class="card w-100 h-100 card-tp">
+                    <div class="ratio ratio-16x9" style="background-image: url('{raiz}archivos/originales/{imagen}');">
+                    </div>
+                    <div class="card-body p-4 p-lg-5">
+                        <h5 class="card-title text-light">{nombre}</h5>
+                        <p class="card-text text-light mb-0">{cuerpo}
+                            <a href="{link}" target="_blank"
+                                class="text-gg fw-bold  text-decoration-none">{txtprensaSeguir}</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            {{/bloquePrensa}}
+        </div>
+    </div>
+    {ctaNS}
+</div>

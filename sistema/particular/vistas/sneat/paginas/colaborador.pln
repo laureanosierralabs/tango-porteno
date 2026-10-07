@@ -1,0 +1,115 @@
+<!-- Content -->
+{{/bloqueEmpleado}}
+<div class="container-xxl flex-grow-1 container-p-y">
+
+
+    <h4 class="fw-bold py-3 mb-4">
+        <span class="text-muted fw-light">Usuario / Ver /</span> Cuenta
+    </h4>
+    <div class="row">
+        <!-- User Sidebar -->
+        <div class="col-xl-4 col-lg-5 col-md-5 order-1 order-md-0">
+            <!-- User Card -->
+            <div class="card mb-4">
+                <div class="card-body">
+                    <div class="user-avatar-section">
+                        <div class=" d-flex align-items-center flex-column">
+                            <img class="img-fluid rounded my-4" src="{raiz}mini/Sx200x200/{colaborador_foto}"
+                                height="110" width="110" alt="User avatar" />
+                            <div class="user-info text-center">
+                                <h4 class="mb-2">{colaborador_full_name}</h4>
+                                <span class="badge bg-label-secondary">{colaborador_role}</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-around flex-wrap my-4 py-3">
+                        <div class="d-flex align-items-start me-4 mt-3 gap-3">
+                            <span class="badge bg-label-primary p-2 rounded"><i class='bx bx-check bx-sm'></i></span>
+                            <div>
+                                <h5 class="mb-0">{colaborador_aprom}</h5>
+                                <span>Aprovechamiento<br />promedio</span>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-start mt-3 gap-3">
+                            <span class="badge bg-label-primary p-2 rounded"><i
+                                    class='bx bx-customize bx-sm'></i></span>
+                            <div>
+                                <h5 class="mb-0">{colaborador_cursos_cantidad}</h5>
+                                <span>Cursos</span>
+                            </div>
+                        </div>
+                    </div>
+                    <h5 class="pb-2 border-bottom mb-4 mt-4">Detalles</h5>
+                    <div class="info-container">
+                        <ul class="list-unstyled">
+                            <li class="mb-3">
+                                <span class="fw-bold me-2">Usuario/CURP:</span>
+                                <span>{colaborador_username}</span>
+                            </li>
+                            <li class="mb-3">
+                                <span class="fw-bold me-2">Email:</span>
+                                <span>{colaborador_email}</span>
+                            </li>
+                            <li class="mb-3">
+                                <span class="fw-bold me-2">Área crítica:</span>
+                                <span>{colaborador_current_plan}</span>
+                            </li>
+                            <li class="mb-3">
+                                <span class="fw-bold me-2">Grupo:</span>
+                                <span>{colaborador_billing}</span>
+                            </li>
+                            <li class="mb-3">
+                                <span class="fw-bold me-2">Estado:</span>
+                                <span class="badge bg-label-success">Activo</span>
+                            </li>
+                            <li class="mb-3">
+                                <span class="fw-bold me-2">Rol:</span>
+                                <span>{colaborador_role}</span>
+                            </li>
+                            <li class="mb-3">
+                                <span class="fw-bold me-2">Contacto:</span>
+                                <span>{colaborador_telefono}</span>
+                            </li>
+                            <li class="mb-3">
+                                <span class="fw-bold me-2">Estado:</span>
+                                <span>{colaborador_provincia}</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <!-- /User Card -->
+        </div>
+        <!--/ User Sidebar -->
+
+
+        <!-- User Content -->
+        <div class="col-xl-8 col-lg-7 col-md-7 order-0 order-md-1">
+            <!-- User Pills -->
+            <ul class="nav nav-pills flex-column flex-md-row mb-3">
+                <li class="nav-item"><a class="nav-link {activeCuenta}"
+                        href="{raizPanel}colaborador/{colaborador_id}/cuenta"><i
+                            class="bx bx-user me-1"></i>Actividades</a></li>
+                <li class="nav-item"><a class="nav-link {activeCursos}"
+                        href="{raizPanel}colaborador/{colaborador_id}/cursos"><i
+                            class="bx bx-book me-1"></i>Cursos</a></li>
+                <li class="nav-item"><a class="nav-link {activeDisciplina}"
+                        href="{raizPanel}colaborador/{colaborador_id}/disciplina"><i
+                            class="bx bx-bell me-1"></i>Disciplina</a></li>
+                <li class="nav-item"><a class="nav-link {activeShadowing}" href="#"><i
+                            class="bx bx-link-alt me-1"></i>Shadowing</a></li>
+            </ul>
+            <!--/ User Pills -->
+            {internaColaborador}
+        </div>
+        <!--/ User Content -->
+    </div>
+
+</div>
+<!-- / Content -->
+
+{{/bloqueEmpleado}}
+
+
+
+<div class="content-backdrop fade"></div>

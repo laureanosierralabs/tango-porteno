@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+
+<html lang="en" class="light-style layout-menu-fixed" dir="ltr" data-theme="theme-default" data-assets-path="{raiz}assets/sneat/"
+	data-template="vertical-menu-template-free">
+
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0" />
+
+	<title>{cliente}</title>
+
+	<meta name="description" content="" />
+
+	<!-- Favicon -->
+	<link rel="icon" type="image/x-icon" href="{raiz}favicon.ico" />
+
+	<!-- Fonts -->
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap"
+		rel="stylesheet" />
+
+	<!-- Icons. Uncomment required icon fonts -->
+	<link rel="stylesheet" href="{raiz}assets/sneat/vendor/fonts/boxicons.css" />
+
+	<!-- Core CSS -->
+	<link rel="stylesheet" href="{raiz}assets/sneat/vendor/css/rtl/core.css" class="template-customizer-core-css" />
+	<link rel="stylesheet" href="{raiz}assets/sneat/vendor/css/rtl/theme-default.css" class="template-customizer-theme-css" />
+	<link rel="stylesheet" href="{raiz}assets/sneat/vendor/css/theme-default.css" class="template-customizer-theme-css" />
+	<link rel="stylesheet" href="{raiz}assets/sneat/css/demo.css" />
+
+	<!-- Vendors CSS -->
+	<link rel="stylesheet" href="{raiz}assets/sneat/vendor/libs/perfect-scrollbar/perfect-scrollbar.css" />
+
+	<!-- Page CSS -->
+	{cssPropio}
+	<!-- Helpers -->
+	<script src="{raiz}assets/sneat/vendor/js/helpers.js?v={version}"></script>
+
+	<!--! Template customizer & Theme config files MUST be included after core stylesheets and helpers.js in the <head> section -->
+	<!--? Config:  Mandatory theme config file contain global vars & default theme options, Set your preferred theme option in this file.  -->
+	<script src="{raiz}assets/sneat/js/config.js?v={version}"></script>
+
+	<!-- CSS -->
+	<link href="https://cdn.jsdelivr.net/npm/quill@2.0.2/dist/quill.snow.css" rel="stylesheet">
+	<!-- JS -->
+	<script src="https://cdn.jsdelivr.net/npm/quill@2.0.2/dist/quill.min.js"></script>
+</head>
+
+<body>
+	{pagina}
+
+	<!-- Core JS -->
+	<!-- build:js assets/vendor/js/core.js -->
+	<script src="{raiz}assets/sneat/vendor/libs/jquery/jquery.js?v={version}"></script>
+	<script src="{raiz}assets/sneat/vendor/libs/popper/popper.js?v={version}"></script>
+	<script src="{raiz}assets/sneat/vendor/js/bootstrap.js?v={version}"></script>
+	<script src="{raiz}assets/sneat/vendor/libs/perfect-scrollbar/perfect-scrollbar.js?v={version}"></script>
+
+	<script src="{raiz}assets/sneat/vendor/libs/hammer/hammer.js?v={version}"></script>
+	<script src="{raiz}assets/sneat/vendor/libs/i18n/i18n.js?v={version}"></script>
+	<script src="{raiz}assets/sneat/vendor/libs/typeahead.bundle.js?v={version}"></script>
+
+	<script src="{raiz}assets/sneat/vendor/js/menu.js?v={version}"></script>
+	<!-- endbuild -->
+
+	<script>
+		var isDarkStyle = false;
+		var assetsPath = '/assets/sneat/';
+		window.PathsDinamicos = {
+			raizPanel: '{raizPanel}',
+			dinamicoJson: '{raizApi}{rutaDinamicaAlJson}',
+			dinamicoEditar: '{raizApi}{rutaDinamicaEditar}',
+			dinamicoBorrar: '{raizApi}{rutaDinamicaBorrar}',
+			dinamicoExportar: false,
+		};
+		var isRtl = false;
+
+	</script>
+	<!-- Page JS -->
+	{jsPropio}
+
+	<!-- Main JS -->
+	<script src="{raiz}assets/sneat/js/main.js?v={version}"></script>
+
+	<!-- Place this tag in your head or just before your close body tag. -->
+	<script async defer src="https://buttons.github.io/buttons.js?v={version}"></script>
+
+	<!-- Bitdix JS -->
+	<script src="{raiz}assets/bitdix/bitdix.bs5.js?v={version}"></script>
+	<script src="{raiz}assets/sneat/bitdix.js?v={version}"></script>
+	<script src="{raiz}assets/bitdix/quill.js?v={version}"></script>
+
+</body>
+
+</html>

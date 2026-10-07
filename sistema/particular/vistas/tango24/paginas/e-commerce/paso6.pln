@@ -1,0 +1,47 @@
+<p class="text-light  text-center fw-bold h4 mb-4">Datos de pago</p>
+<div class="row justify-content-center gy-3 text-center gx-1">
+    <div class="col-auto">
+        <h3 class="h6"><span class="badge badge-tp rounded-pill" data-bd-resumen="personas">2 adultos</span></h3>
+    </div>
+    <div class="col-auto">
+        <h3 class="h6"><span class="badge badge-tp rounded-pill" data-bd-resumen="fecha">12/06/2024</span></h3>
+    </div>
+    <div class="col-auto">
+        <h3 class="h6"><span class="badge badge-tp rounded-pill text-capitalize" data-bd-resumen="turno">Almuerzo</span>
+        </h3>
+    </div>
+</div>
+<select name="metodo" class="form-control my-4" placeholder="Seleccionar método de pago">
+    <option>Tarjeta de crédito</option>
+    <option>Tarjeta de débito</option>
+</select>
+<div class="row justify-content-center align-items-center gy-3 text-center gx-1 mt-2 mb-5">
+    <div class="col-2">
+        <img alt="icon candado" src="{raiz}assets/img/icon_candado.png" class="img-fluid" />
+    </div>
+    <div class="col-10">
+        <p class="mb-0 text-light text-start small">Será redirigido al sitio de pagos de Worldline/NPS
+            donde se tomarán sus datos de forma segura.</p>
+    </div>
+    <div class="col-2">
+        <img alt="icon tarjeta" src="{raiz}assets/img/icon_tarjeta.png" class="img-fluid" />
+    </div>
+    <div class="col-10">
+        <p class="mb-0 text-light text-start small">Asegúrese de tener a mano los datos de su
+            tarjeta.</p>
+    </div>
+    <div class="col-2">
+        <img alt="icon casa" src="{raiz}assets/img/icon_casa.png" class="img-fluid" />
+    </div>
+    <div class="col-10">
+        <p class="mb-0 text-light text-start small">Al finalizar el pago volverá al sitio de
+            Tango Porteño.</p>
+    </div>
+    <div class="col-2">
+        <img alt="icon mail" src="{raiz}assets/img/icon_mail.png" class="img-fluid" />
+    </div>
+    <div class="col-10 text-light text-start">
+        <p class="mb-0 text-light text-start small">Compruebe su correo electrónico, le enviaremos
+            un resumen de compra.</p>
+    </div>
+</div>

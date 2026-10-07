@@ -1,0 +1,7 @@
+<section class="seccion error-404">
+    <div class="contenedor encabezado">
+        <h1 class="titulo-seccion oro">{mensaje}</h1>
+        <p>{codigo}</p>
+        <a class="boton boton--oro" href="{raizPanel}">Tango Porteño</a>
+    </div>
+</section>

@@ -1,0 +1,200 @@
+#formReserva select[name="pais"],
+#formReserva select[name="producto"],
+#formReserva select[name="transporte"],
+#formReserva select[name="hotel"],
+#formReserva select[name="tarjeta"],
+#formReserva select[name="idioma"] {
+    background-color: var(--bordo);
+    border: none;
+    border-radius: 0;
+    border-bottom: 1px solid var(--dorado);
+    color: var(--bs-light);
+}
+
+.datepicker-inline {
+    width: 100%;
+}
+
+#datepicker table {
+    width: 100%;
+    text-align: center;
+}
+
+#datepicker {
+    color: var(--bs-light);
+}
+
+.datepicker .datepicker-switch:hover, 
+.datepicker .next:hover, 
+.datepicker .prev:hover, 
+.datepicker tfoot tr th:hover,
+.datepicker table tr td span.focused, 
+.datepicker table tr td span:hover,
+.datepicker table tr td.day.focused,
+.datepicker table tr td.day:hover {
+    color: var(--bs-dark);
+}
+
+.datepicker td[data-date].day {
+    padding-top: 5px;
+    padding-bottom: 5px;
+    background-color: var(--cal-claro);
+    border-radius: 0;
+    position: relative;
+    width: calc(100% / 7);
+}
+
+.datepicker td[data-date].old.day {
+    background-color: var(--cal-oscuro);
+}
+
+.datepicker td[data-date].active.day {
+    background: var(--grad-gold);
+    color: var(--bs-dark);
+}
+
+:root {
+    --cal-oscuro: #5f0927;
+    --cal-claro: #871939;
+}
+
+.badge-tp {
+    border: 1px solid var(--dorado);
+    padding: .5rem 1.5rem;
+}
+
+input.form-control {
+    background-color: transparent;
+    border: none;
+    border-radius: 0;
+    border-bottom: 1px solid var(--dorado);
+    color: var(--bs-light) !important;
+}
+
+.form-floating>label {
+    color: var(--bs-light)
+}
+
+.form-floating>.form-control-plaintext~label::after,
+.form-floating>.form-control:focus~label::after,
+.form-floating>.form-control:not(:placeholder-shown)~label::after,
+.form-floating>.form-select~label::after,
+.form-floating>.form-control:not(:placeholder-shown)~label,
+.form-floating>.form-control:focus~label {
+    background-color: transparent;
+    color: var(--dorado) !important;
+}
+
+.form-floating>.form-control-plaintext:focus,
+.form-floating>.form-control-plaintext:not(:placeholder-shown),
+.form-floating>.form-control:focus,
+.form-floating>.form-control:not(:placeholder-shown) {
+    background-color: transparent;
+}
+
+
+/* custom */
+
+body > pre { /* debug errors */
+    width: calc(100% - 10px);
+    word-break: normal;
+    white-space: preserve;
+    z-index: 1000;
+    background: #B4EDFF;
+    color: #000;
+    font-family: Consolas, monospace;
+    font-size: 12px;
+    line-height: 15px;
+    padding: 5px;
+}
+
+[data-bd="goon"],
+input[type="submit"] {
+    width: 200px;
+}
+[data-bd="goon"].loading {
+    animation: move-bg 1s linear infinite;
+}
+@keyframes move-bg {
+    from {background-position-x: 0;}
+    to   {background-position-x: 200px;}
+}
+.badge-tp {
+    white-space: break-spaces;   
+}
+.card-body {
+    min-height: 200px;
+}
+.resumen-pills {
+    margin-top: 0.5rem;
+}
+.resumen-pills > .col-auto {
+    margin-top: 0.1rem;
+}
+.error-producto {
+    margin-top: -1rem;
+    font-size: 0.8rem;
+}
+.cursor-progress {
+    cursor: progress;
+}
+.no-pointer-events {
+    pointer-events: none;
+}
+
+/* marcas almuerzo y cena en mobile */
+@media (max-width: 575px) {
+    [data-date]:before {
+        top: -4px !important;
+        left: 1px !important;
+    }
+    [data-date]:after {
+        top: -4px !important;
+        right: 1px !important;
+    }
+}
+
+/* spinners */
+.loading-spinner {
+    cursor: wait;
+}
+.loading-spinner > * {
+    pointer-events: none;
+}
+.loading-spinner {
+    min-width: 130px;
+    min-height: 130px;
+    position: relative;
+    margin: auto;
+}
+.loading-spinner:before {
+    border-width: 0 10px 0 0;
+    border-style: solid;
+    border-color: #fff;
+    border-radius: 50%;
+    display: block;
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    content: "";
+    animation: spin 1s infinite linear;
+    z-index: 501;
+}
+.loading-spinner.sm {
+    min-width: 85px;
+    min-height: 85px;
+}
+.loading-spinner.sm:before {
+    border-width: 0 7px 0 0;
+    width: 75px;
+    height: 75px;
+}
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}

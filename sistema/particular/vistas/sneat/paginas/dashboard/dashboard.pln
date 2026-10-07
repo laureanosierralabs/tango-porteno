@@ -1,0 +1,124 @@
+<!-- Content wrapper -->
+<div class="content-wrapper">
+	<!-- Content -->
+
+	<div class="container-xxl flex-grow-1 container-p-y">
+		<div class="row">
+			<div class="col-lg-12 mb-4 order-0">
+				<div class="card">
+					<div class="d-flex align-items-end row">
+						<div class="col-sm-7">
+							<div class="card-body">
+								<h5 class="card-title text-primary">¡Bienvenid@, {plnusr_nombre}!</h5>
+							</div>
+						</div>
+						<div class="col-sm-5 text-center text-sm-left">
+							<div class="card-body pb-0 px-0 px-md-4">
+								<img src="{raiz}assets/sneat/img/illustrations/man-with-laptop-light.png" height="140"
+									alt="View Badge User" data-app-dark-img="illustrations/man-with-laptop-dark.png"
+									data-app-light-img="illustrations/man-with-laptop-light.png" />
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+
+		</div>
+		<!-- / Content -->
+
+		<div class="col-12 mb-4">
+			<div class="card">
+				<div class="card-header d-flex justify-content-between">
+					<div>
+						<h5 class="card-title mb-0">Calificaciones promedio</h5>
+						<small class="text-muted">Por fecha</small>
+					</div>
+					<div class="dropdown d-none">
+						<button type="button" class="btn dropdown-toggle px-0" data-bs-toggle="dropdown"
+							aria-expanded="false"><i class="bx bx-calendar"></i></button>
+						<ul class="dropdown-menu dropdown-menu-end">
+							<li><a href="javascript:void(0);" class="dropdown-item d-flex align-items-center">Today</a>
+							</li>
+							<li><a href="javascript:void(0);"
+									class="dropdown-item d-flex align-items-center">Yesterday</a></li>
+							<li><a href="javascript:void(0);" class="dropdown-item d-flex align-items-center">Last 7
+									Days</a></li>
+							<li><a href="javascript:void(0);" class="dropdown-item d-flex align-items-center">Last 30
+									Days</a></li>
+							<li>
+								<hr class="dropdown-divider">
+							</li>
+							<li><a href="javascript:void(0);" class="dropdown-item d-flex align-items-center">Current
+									Month</a></li>
+							<li><a href="javascript:void(0);" class="dropdown-item d-flex align-items-center">Last
+									Month</a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="card-body">
+					<div id="lineAreaChart"></div>
+				</div>
+			</div>
+		</div>
+
+		<div class="col-12 mb-4">
+			<div class="card">
+				<div class="card-header d-flex justify-content-between align-items-md-center align-items-start">
+					<h5 class="card-title mb-0">Métricas</h5>
+				</div>
+				<div class="table-responsive">
+					<table class="table">
+						<thead>
+							<tr>
+								<th>Indicador</th>
+								<th>Meta</th>
+								<th>Operadores Cantidad</th>
+								<th>Operadores Porcentaje</th>
+								<th>Técnicos Cantidad</th>
+								<th>Técnicos Porcentaje</th>
+							</tr>
+						</thead>
+						<tbody>
+							{{/bloqueTabla}}
+							<tr>
+								<th>{indicador}</th>
+								<td class="text-end">{meta}</td>
+								<td class="text-end">{operadores_cantidad}</td>
+								<td class="text-end">{operadores_porcentaje}</td>
+								<td class="text-end">{tecnicos_cantidad}</td>
+								<td class="text-end">{tecnicos_porcentaje}</td>
+							</tr>
+							{{/bloqueTabla}}
+						</tbody>
+					</table>
+				</div>
+				<div class="card-body">
+					<div id="barChart"></div>
+				</div>
+				<div class="card-header d-flex justify-content-between align-items-md-center align-items-start">
+					<h5 class="card-title mb-0">Reincidencia Reprobatoria</h5>
+				</div>
+				<div class="card-datatable table-responsive">
+					<table class="datatables-users table border-top">
+						<thead>
+							<tr>
+								<th>CURP</th>
+								<th>NOMBRE</th>
+								<th>APELLIDO PATERNO</th>
+								<th>APELLIDO MATERNO</th>
+								<th>PUESTO</th>
+								<th>CURSOS REPROBADOS</th>
+							</tr>
+						</thead>
+					</table>
+				</div>
+				<div class="card-footer d-flex justify-content-end align-items-center">
+					<h5 class="card-title mb-0"><span class="badge bg-info">Última actualización:
+							{ultimaActualizacion}</span></h5>
+				</div>
+			</div>
+		</div>
+		{footer}
+	</div>
+	<!-- Content wrapper -->

@@ -1,0 +1,157 @@
+<!-- Content wrapper -->
+<div class="content-wrapper">
+
+    <!-- Content -->
+
+    <div class="container-xxl flex-grow-1 container-p-y">
+
+        {{/bloqueEstadistica}}
+        <div class="row g-4 mb-4 justify-content-center">
+            <div class="col-sm-6 col-xl-3">
+                <div class="card">
+                    <div class="card-body">
+                        <div class="d-flex align-items-start justify-content-between">
+                            <div class="content-left">
+                                <span>Aceptaron el documento</span>
+                                <div class="d-flex align-items-end mt-2">
+                                    <h4 class="mb-0 me-2">{tosCantidad}</h4>
+                                    <small class="text-success">({tosPorcentaje}%)</small>
+                                </div>
+                                <small>Usuarios</small>
+                            </div>
+                            <span class="badge bg-label-primary rounded p-2">
+                                <i class="bx bx-file bx-sm"></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6 col-xl-3">
+                <div class="card">
+                    <div class="card-body">
+                        <div class="d-flex align-items-start justify-content-between">
+                            <div class="content-left">
+                                <span>Vieron su calendario de grupo</span>
+                                <div class="d-flex align-items-end mt-2">
+                                    <h4 class="mb-0 me-2">{calendarioCantidad}</h4>
+                                    <small class="text-success">({calendarioPorcentaje}%)</small>
+                                </div>
+                                <small>Usuarios</small>
+                            </div>
+                            <span class="badge bg-label-danger rounded p-2">
+                                <i class="bx bx-calendar bx-sm"></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        {{/bloqueEstadistica}}
+        <!-- Users List Table -->
+        <div class="card">
+            <div class="card-header border-bottom">
+                <h5 class="card-title">Filtrar</h5>
+                <div class="d-flex justify-content-between align-items-center row py-3 gap-3 gap-md-0">
+                    <div class="col-md user_role"></div>
+                    <div class="col-md user_plan"></div>
+                    <div class="col-md user_tos"></div>
+                    <div class="col-md user_grupo"></div>
+                    <div class="col-md user_status"></div>
+                </div>
+            </div>
+            <div class="card-datatable table-responsive">
+                <table class="datatables-users table border-top">
+                    <thead>
+                        <tr>
+                            <th></th>
+                            <th>Colaborador</th>
+                            <th>Rol</th>
+                            <th>Área crítica</th>
+                            <th>Grupo</th>
+                            <th>Aprovechamiento promedio</th>
+                            <th>D/A/I</th>
+                            <th>Aceptó el documento</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                </table>
+            </div>
+            <!-- Offcanvas to add new user -->
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasAddUser"
+                aria-labelledby="offcanvasAddUserLabel">
+                <div class="offcanvas-header">
+                    <h5 id="offcanvasAddUserLabel" class="offcanvas-title">Agregar usuario</h5>
+                    <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas"
+                        aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body mx-0 flex-grow-0">
+                    <form class="add-new-user pt-0" id="addNewUserForm" onsubmit="return false">
+                        <div class="mb-3">
+                            <label class="form-label" for="add-user-fullname">Nombre completo</label>
+                            <input type="text" class="form-control" id="add-user-fullname" placeholder="John Doe"
+                                name="userFullname" aria-label="John Doe" />
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="add-user-email">Email</label>
+                            <input type="text" id="add-user-email" class="form-control"
+                                placeholder="john.doe@example.com" aria-label="john.doe@example.com" name="userEmail" />
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="add-user-contact">Contacto</label>
+                            <input type="text" id="add-user-contact" class="form-control phone-mask"
+                                placeholder="+52 (609) 988-44-11" aria-label="john.doe@example.com"
+                                name="userContact" />
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="add-user-company">Compañía</label>
+                            <input type="text" id="add-user-company" class="form-control" placeholder="Ford"
+                                aria-label="jdoe1" name="companyName" />
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="country">País</label>
+                            <select id="country" class="select2 form-select">
+                                <option value="">Select</option>
+                                <option value="Canadá">Canadá</option>
+                                <option value="México">México</option>
+                                <option value="USA">USA</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="user-role">Rol</label>
+                            <select id="user-role" class="form-select">
+                                <option value="subscriber">Técnico</option>
+                                <option value="editor">Operador</option>
+                                <!-- <option value="maintainer">Mantenimiento</option>
+                                <option value="author">Planta</option>
+                                <option value="admin">Administrador</option> -->
+                            </select>
+                        </div>
+                        <div class="mb-4">
+                            <label class="form-label" for="user-plan">Área crítica</label>
+                            <select id="user-plan" class="form-select">
+                                <option value="basic">Maquinados</option>
+                                <option value="enterprise">PDU</option>
+                                <option value="company">Emotor</option>
+                                <option value="team">Engranes</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary me-sm-3 me-1 data-submit">Enviar</button>
+                        <button type="reset" class="btn btn-label-secondary"
+                            data-bs-dismiss="offcanvas">Cancelar</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+
+
+    </div>
+    <!-- / Content -->
+
+
+
+
+    <div class="content-backdrop fade"></div>
+</div>
+<!-- Content wrapper -->

@@ -1,0 +1,12 @@
+<!-- Vendors JS -->
+<script src="{raiz}assets/sneat/vendor/libs/moment/moment.js"></script>
+<script src="{raiz}assets/sneat/vendor/libs/datatables-bs5/datatables-bootstrap5.js"></script>
+<script src="{raiz}assets/sneat/vendor/libs/select2/select2.js"></script>
+<script src="{raiz}assets/sneat/vendor/libs/formvalidation/dist/js/FormValidation.min.js"></script>
+<script src="{raiz}assets/sneat/vendor/libs/formvalidation/dist/js/Bootstrap5.min.js"></script>
+<script src="{raiz}assets/sneat/vendor/libs/formvalidation/dist/js/AutoFocus.min.js"></script>
+<script src="{raiz}assets/sneat/vendor/libs/cleavejs/cleave.js"></script>
+<script src="{raiz}assets/sneat/vendor/libs/cleavejs/cleave-phone.js"></script>
+
+<!-- Page JS -->
+<script src="{raiz}assets/sneat/js/app-user-list.js?v={version}"></script>

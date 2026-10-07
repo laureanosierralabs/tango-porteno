@@ -1,0 +1,4 @@
+<link rel="stylesheet" href="{raiz}assets/sneat/vendor/libs/apex-charts/apex-charts.css" />
+<link rel="stylesheet" href="{raiz}assets/sneat/vendor/libs/datatables-bs5/datatables.bootstrap5.css">
+<link rel="stylesheet" href="{raiz}assets/sneat/vendor/libs/datatables-bs5/responsive.bootstrap5.css">
+<link rel="stylesheet" href="{raiz}assets/sneat/vendor/libs/datatables-bs5/buttons.bootstrap5.css">

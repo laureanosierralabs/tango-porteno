@@ -1,0 +1,12 @@
+<p class="text-light  text-center fw-bold h4 mb-4">Reserva</p>
+<div class="row justify-content-center gy-3 text-center">
+    <div class="col-12">
+        <h3><span class="badge badge-tp rounded-pill" data-bd-resumen="personas">2 adultos</span></h3>
+    </div>
+    <div class="col-12">
+        <h3><span class="badge badge-tp rounded-pill" data-bd-resumen="fecha">12/06/2024</span></h3>
+    </div>
+    <div class="col-12">
+        <h3><span class="badge badge-tp rounded-pill text-capitalize" data-bd-resumen="turno">Almuerzo</span></h3>
+    </div>
+</div>

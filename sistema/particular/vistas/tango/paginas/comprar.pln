@@ -1,0 +1,41 @@
+<div id="internaComprar" class="py-3">
+    <div class="text-center px-2 py-3">
+        <h3 class="fs-0 tp-titulo-interno">
+            {txtcomprarTitulo}
+        </h3>
+    </div>
+    <div class="text-center  px-2 py-3">
+        <p class="text-light fs-3">{txtcomprarAdquiri}
+        </p>
+    </div>
+    <div class="container my-5">
+        <div class="row align-items-center gy-3 g-lg-5 justify-content-center">
+            <div class="col-lg-5 order-1 order-lg-1">
+                <img src="{raiz}{imgMcomprarGYG}" class="d-block d-lg-none mx-auto img-fluid" />
+                <img src="{raiz}{imgDcomprarGYG}" class="d-none d-lg-block mx-auto img-fluid" />
+            </div>
+            <div class="col-lg-5 text-center order-2 order-lg-3">
+                <a data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="{txtcomprarGYGHover}"
+                    href="https://tangoporteno.com.ar/?partner_id=D4UCOSW&partner_ticketing_activity_ids=451860,456174&partner_ticketing_language={txtcomprarGYGIdioma}"
+                    class="btn btn-warning btn-lg px-5 btn-tg mx-auto">{txtcomprarBotonGYG}</a>
+            </div>
+            <div class="col-lg-5 order-3 order-lg-2 pt-5 pt-lg-0">
+                <img src="{raiz}{imgMcomprarTG}" class="d-block d-lg-none mx-auto img-fluid" />
+                <img src="{raiz}{imgDcomprarTG}" class="d-none d-lg-block mx-auto img-fluid" />
+            </div>
+            <div class="col-lg-5 text-center order-4 order-lg-4">
+                <a href="{raizPanel}comprar" class="btn btn-warning btn-lg  px-5 btn-tg mx-auto">{txtcomprarBotonTG}</a>
+            </div>
+        </div>
+    </div>
+</div>
+<script>
+    function initSeccion() {
+        const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+        const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl));
+    }
+</script>
+<!-- Partner ticketing -->
+<script defer data-gyg-partner-hash="D4UCOSW" data-gyg-currency="USD"
+    src="https://cdn.getyourguide.com/partner-ticketing/latest/ticketing.umd.min.js"></script>
+<!-- End partner ticketing -->

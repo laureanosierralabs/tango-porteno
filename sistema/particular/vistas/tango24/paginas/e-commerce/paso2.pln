@@ -1,0 +1,20 @@
+<p class="text-light  text-center fw-bold h4 mb-4">Horario</p>
+<div class="row align-items-center gy-4 mb-4" data-bd-hay="almuerzo">
+    <div class="col-6">
+        <a href="#" class="btn btn-warning btn-lg  px-5 btn-tg w-100 mb-0" data-bd-quiero="almuerzo">Almuerzo</a>
+    </div>
+    <div class="col-6">
+        <p class="text-light mb-0">Comienzo: 12.30 hs<br />
+            Show: 14.00 hs</p>
+    </div>
+</div>
+<div class="row align-items-center gy-4 mb-4" data-bd-hay="cena">
+    <div class="col-6">
+        <a href="#" class="btn btn-warning btn-lg  px-5 btn-tg w-100 mb-0" data-bd-quiero="cena">Cena</a>
+    </div>
+    <div class="col-6">
+        <p class="text-light mb-0">Comienzo: 20.30 hs<br />
+            Show: 22.30 hs</p>
+    </div>
+</div>
+<input name="turno" value="" type="hidden" />

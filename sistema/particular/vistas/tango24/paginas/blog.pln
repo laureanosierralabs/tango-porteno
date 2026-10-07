@@ -1,0 +1,67 @@
+<div id="internaPrensa" class="py-3">
+    <div class="container">
+        <div class="row justify-content-center align-items-center">
+            <div class="col-lg-7">
+                <div class="text-center px-2 py-3 d-flex">
+                    <h1 class="fs-0 tp-titulo-interno tp-ab-h1 mx-auto">{txtprensaTitulo}</h1>
+                </div>
+            </div>
+            <div class="col-lg-5">
+                <div class="text-center  px-2 py-3">
+                    <h2 class="text-light tp-m-h3">{txtprensaSubtitulo}</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+    <img alt="libro pequeño" src="{raiz}assets/img25/libro-sm2.webp" class="d-lg-none w-100" />
+    <img alt="libro grande" src="{raiz}assets/img25/libro-lg2.webp" class="d-none d-lg-block w-100" />
+    <div class="container my-5">
+        <div class="row row-cols-1 g-3 g-lg-5 row-cols-lg-2 justify-content-start" id="lstBlogNotas">
+        </div>
+        <div class="row justify-content-center">
+            <div class="col-auto mt-5">
+                <a href="{raizApi}blog/mas" class="btn btn-warning btn-sm btn-tg" id="btnCargarBlogMasNotas" data-bitdix="ajaxLink"
+                    data-callback="cargarMasNotasBlog">{txtblogMasNotas}</a>
+            </div>
+            <div class="col d-none" data-modelo="nota">
+                <div class="card w-100 h-100 card-tp">
+                    <div class="ratio ratio-16x9">
+                        <img data-alt="" data-src="" class="w-100 h-100 object-cover">
+                    </div>
+                    <div class="card-body p-4 p-lg-5">
+                        <h5 class="card-title text-light tp-m-h3" data-texto="nombre"></h5>
+                        <p class="card-text text-light mb-0 tp-m-h4"><span data-texto="copete"></span>
+                            <a href="#" data-href="" class="text-gg fw-bold  text-decoration-none tp-m-h4 d-inline-block">{txtprensaSeguir}</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    {ctaNS}
+</div>
+<script>
+    function initSeccion() {
+        $('#btnCargarBlogMasNotas').click();
+    }
+    function cargarMasNotasBlog(e, json) {
+        if (json.data.notas.length > 0) {
+            json.data.notas.forEach(nota => {
+                var clon = $('[data-modelo="nota"]').clone();
+                clon.removeAttr('data-modelo').removeClass('d-none');
+                clon.find('[data-alt]').attr('alt', 'imagen cargada ' + nota.nombre);
+                clon.find('[data-href]').attr('href', nota.link);
+                clon.find('[data-texto="nombre"]').text(nota.nombre);
+                clon.find('[data-texto="copete"]').text(nota.copete);
+                clon.find('[data-src]').attr('src', nota.imagenLink);
+                $('#lstBlogNotas').append(clon);
+            });
+        }
+        if (json.data.verMas == null) {
+            $('#btnCargarBlogMasNotas').remove();
+        }
+        else {
+            $('#btnCargarBlogMasNotas').attr('href', json.data.verMas);
+        }
+    }
+</script>
