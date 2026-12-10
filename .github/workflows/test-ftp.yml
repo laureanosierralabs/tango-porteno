@@ -1,0 +1,51 @@
+name: Test FTP connection
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  test-ftps:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Verify explicit FTPS (read only)
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_SERVER_DIR: ${{ secrets.FTP_SERVER_DIR }}
+        run: |
+          python3 - <<'PY'
+          import os
+          import ssl
+          from ftplib import FTP_TLS
+
+          required = ("FTP_SERVER", "FTP_USERNAME", "FTP_PASSWORD", "FTP_SERVER_DIR")
+          if not all(os.environ.get(key) for key in required):
+              raise SystemExit("One or more required secrets are missing.")
+          if os.environ["FTP_SERVER_DIR"].rstrip("/") != "/web":
+              raise SystemExit("Unexpected target directory; check FTP_SERVER_DIR.")
+          stage = "connection"
+          try:
+              with FTP_TLS(context=ssl.create_default_context(), timeout=25) as ftp:
+                  ftp.connect(os.environ["FTP_SERVER"], 21)
+                  stage = "TLS verification"
+                  ftp.auth()
+                  stage = "authentication"
+                  ftp.login(os.environ["FTP_USERNAME"], os.environ["FTP_PASSWORD"])
+                  stage = "encrypted data connection"
+                  ftp.prot_p()
+                  stage = "target directory"
+                  ftp.cwd(os.environ["FTP_SERVER_DIR"])
+                  stage = "read-only directory listing"
+                  names = ftp.nlst()
+                  if not any(name.rstrip("/").rsplit("/", 1)[-1] == "index.php" for name in names):
+                      raise SystemExit("Target directory does not contain index.php.")
+                  stage = "disconnect"
+                  ftp.quit()
+              print("SUCCESS: verified TLS, authenticated and confirmed /web/index.php. No files changed.")
+          except Exception as exc:
+              raise SystemExit(f"FAILED during {stage}: {type(exc).__name__}. No unencrypted fallback attempted.") from None
+          PY
