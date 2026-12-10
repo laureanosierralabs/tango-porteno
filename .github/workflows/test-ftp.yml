@@ -20,6 +20,7 @@ jobs:
           python3 - <<'PY'
           import os
           import ssl
+          import subprocess
           from ftplib import FTP_TLS
 
           required = ("FTP_SERVER", "FTP_USERNAME", "FTP_PASSWORD", "FTP_SERVER_DIR")
@@ -46,6 +47,30 @@ jobs:
                   stage = "disconnect"
                   ftp.quit()
               print("SUCCESS: verified TLS, authenticated and confirmed /web/index.php. No files changed.")
+          except ssl.SSLCertVerificationError as exc:
+              print(f"Certificate verification code: {exc.verify_code}")
+              print(f"Certificate verification reason: {exc.verify_message!r}")
+              # Inspect the offered public certificate only; never authenticate
+              # or send any credentials on an unverified connection.
+              try:
+                  inspect_context = ssl.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
+                  inspect_context.check_hostname = False
+                  inspect_context.verify_mode = ssl.CERT_NONE
+                  with FTP_TLS(context=inspect_context, timeout=15) as probe:
+                      probe.connect(os.environ["FTP_SERVER"], 21)
+                      probe.auth()
+                      der = probe.sock.getpeercert(binary_form=True)
+                  details = subprocess.run(
+                      ["openssl", "x509", "-inform", "DER", "-noout",
+                       "-subject", "-issuer", "-dates", "-ext",
+                       "subjectAltName", "-fingerprint", "-sha256"],
+                      input=der, capture_output=True, timeout=10, check=False,
+                  )
+                  for line in details.stdout.decode("utf-8", errors="replace").splitlines():
+                      print(f"Unverified public certificate: {line!r}")
+              except Exception as diagnostic_error:
+                  print(f"Certificate inspection unavailable: {type(diagnostic_error).__name__}")
+              raise SystemExit("TLS verification failed. No credentials sent on an unverified connection.") from None
           except Exception as exc:
               raise SystemExit(f"FAILED during {stage}: {type(exc).__name__}. No unencrypted fallback attempted.") from None
           PY
